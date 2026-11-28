@@ -1,15 +1,6 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[Black Hat India 2026 Official CTF](https://ctf.blackhat-india.com/)"  
-            [![](){ width="200" align=left }](https://ctf.blackhat-india.com/)  
-            **比赛名称** : [Black Hat India 2026 Official CTF](https://ctf.blackhat-india.com/)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-11-28 22:00:00 - 2026-11-29 22:00:00 UTC+8  
-            **比赛权重** : 0.00  
-            **赛事主办** : CTF7 (https://ctftime.org/team/445464)  
-            **添加日历** : https://ctftime.org/event/3510.ics  
-            
         ??? Quote "[BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)"  
             [![](https://ctftime.org/media/events/9f419586e0dedbff0130e6f487ddc54c_1.png){ width="200" align=left }](https://blackhatmea.com/capture-the-flag)  
             **比赛名称** : [BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)  
@@ -36,4 +27,13 @@
             **比赛权重** : 0.00  
             **赛事主办** : ascii overflow (https://ctftime.org/team/15360)  
             **添加日历** : https://ctftime.org/event/3518.ics  
+            
+        ??? Quote "[x3CTF 2026](https://x3c.tf/)"  
+            [![](https://ctftime.org/media/events/786e257b702d338e92f52ec66515ba53.png){ width="200" align=left }](https://x3c.tf/)  
+            **比赛名称** : [x3CTF 2026](https://x3c.tf/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-05 02:00:00 - 2026-12-07 02:00:00 UTC+8  
+            **比赛权重** : 0.00  
+            **赛事主办** : x3CTF (https://ctftime.org/team/309820)  
+            **添加日历** : https://ctftime.org/event/3450.ics  
             
