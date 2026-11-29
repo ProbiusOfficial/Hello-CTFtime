@@ -203,15 +203,6 @@
                 **赛事主办** : UWSP Pointers (https://ctftime.org/team/231536)  
                 **添加日历** : https://ctftime.org/event/3020.ics  
                 
-            ??? Quote "[CyberNSK2027-Qualifier](https://quals.sslctf.ru/)"  
-                [![](https://ctftime.org/media/events/photo_2024-09-18_12-55-46_4.jpg){ width="200" align=left }](https://quals.sslctf.ru/)  
-                **比赛名称** : [CyberNSK2027-Qualifier](https://quals.sslctf.ru/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-11-28 17:00:00 - 2026-11-29 05:00:00 UTC+8  
-                **比赛权重** : 0  
-                **赛事主办** : siberiansecurityleague (https://ctftime.org/team/425775)  
-                **添加日历** : https://ctftime.org/event/3489.ics  
-                
             ??? Quote "[Black Hat India 2026 Official CTF](https://ctf.blackhat-india.com/)"  
                 [![](){ width="200" align=left }](https://ctf.blackhat-india.com/)  
                 **比赛名称** : [Black Hat India 2026 Official CTF](https://ctf.blackhat-india.com/)  
@@ -225,6 +216,15 @@
         === "国内赛事"
     
         === "国外赛事"
+            ??? Quote "[CyberNSK2027-Qualifier](https://quals.sslctf.ru/)"  
+                [![](https://ctftime.org/media/events/photo_2024-09-18_12-55-46_4.jpg){ width="200" align=left }](https://quals.sslctf.ru/)  
+                **比赛名称** : [CyberNSK2027-Qualifier](https://quals.sslctf.ru/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2026-11-28 17:00:00 - 2026-11-29 05:00:00 UTC+8  
+                **比赛权重** : 0  
+                **赛事主办** : siberiansecurityleague (https://ctftime.org/team/425775)  
+                **添加日历** : https://ctftime.org/event/3489.ics  
+                
             ??? Quote "[L3m0n CTF 2026 (Quals)](https://l3m0nctf.xyz/)"  
                 [![](https://ctftime.org/media/events/logo_4.jpeg){ width="200" align=left }](https://l3m0nctf.xyz/)  
                 **比赛名称** : [L3m0n CTF 2026 (Quals)](https://l3m0nctf.xyz/)  
@@ -293,7 +293,7 @@
                 **比赛名称** : [Outback Overflow](http://ctf.hscyber.org/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-11-21 07:00:00 - 2026-11-22 07:00:00 UTC+8  
-                **比赛权重** : 0  
+                **比赛权重** : 25.00  
                 **赛事主办** : HSCC (https://ctftime.org/team/446734)  
                 **添加日历** : https://ctftime.org/event/3425.ics  
                 
@@ -1115,13 +1115,4 @@
                 **比赛权重** : 24.66  
                 **赛事主办** : Brunnerne (https://ctftime.org/team/155032)  
                 **添加日历** : https://ctftime.org/event/3065.ics  
-                
-            ??? Quote "[CTFZone 2026](https://board.ctfz.zone/)"  
-                [![](https://ctftime.org/media/events/logo_ctf.png){ width="200" align=left }](https://board.ctfz.zone/)  
-                **比赛名称** : [CTFZone 2026](https://board.ctfz.zone/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-08-19 16:00:00 - 2026-08-20 00:00:00 UTC+8  
-                **比赛权重** : 0  
-                **赛事主办** : BIZone (https://ctftime.org/team/32190)  
-                **添加日历** : https://ctftime.org/event/3402.ics  
                 
