@@ -38,7 +38,7 @@
                 **添加日历** : https://ctftime.org/event/3518.ics  
                 
             ??? Quote "[x3CTF 2026](https://x3c.tf/)"  
-                [![](https://ctftime.org/media/events/786e257b702d338e92f52ec66515ba53.png){ width="200" align=left }](https://x3c.tf/)  
+                [![](https://ctftime.org/media/events/x3_26_logo_square_v2.png){ width="200" align=left }](https://x3c.tf/)  
                 **比赛名称** : [x3CTF 2026](https://x3c.tf/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-12-05 02:00:00 - 2026-12-07 02:00:00 UTC+8  
@@ -146,7 +146,7 @@
                 **添加日历** : https://ctftime.org/event/3511.ics  
                 
             ??? Quote "[GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)"  
-                [![](https://ctftime.org/media/events/gaianspace-logo-new_1_1.png){ width="200" align=left }](https://gaian.space/ctf)  
+                [![](https://ctftime.org/media/events/gaianspace-avatar-1024.png){ width="200" align=left }](https://gaian.space/ctf)  
                 **比赛名称** : [GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2027-01-03 02:00:00 - 2027-01-04 02:00:00 UTC+8  
