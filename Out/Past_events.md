@@ -103,7 +103,7 @@ comments: true
     **比赛名称** : [WolvCTF 2026](https://wolvctf.io/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-11-21 07:00:00 - 2026-11-23 07:00:00 UTC+8  
-    **比赛权重** : 0  
+    **比赛权重** : 64.65  
     **赛事主办** : wolvsec (https://ctftime.org/team/83621)  
     **添加日历** : https://ctftime.org/event/3049.ics  
     
