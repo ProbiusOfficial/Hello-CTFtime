@@ -1,15 +1,6 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)"  
-            [![](https://ctftime.org/media/events/9f419586e0dedbff0130e6f487ddc54c_1.png){ width="200" align=left }](https://blackhatmea.com/capture-the-flag)  
-            **比赛名称** : [BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-12-01 23:14:59 - 2026-12-03 23:14:59 UTC+8  
-            **比赛权重** : 0.00  
-            **赛事主办** : SAFCSP (https://ctftime.org/team/54707)  
-            **添加日历** : https://ctftime.org/event/3386.ics  
-            
         ??? Quote "[2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)"  
             [![](){ width="200" align=left }](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)  
             **比赛名称** : [2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)  
@@ -36,4 +27,13 @@
             **比赛权重** : 0.00  
             **赛事主办** : x3CTF (https://ctftime.org/team/309820)  
             **添加日历** : https://ctftime.org/event/3450.ics  
+            
+        ??? Quote "[bi0sCTF 2026](https://ctf.bi0s.in/)"  
+            [![](https://ctftime.org/media/events/dark-logo_1.png){ width="200" align=left }](https://ctf.bi0s.in/)  
+            **比赛名称** : [bi0sCTF 2026](https://ctf.bi0s.in/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-05 13:00:00 - 2026-12-07 01:00:00 UTC+8  
+            **比赛权重** : 79.51  
+            **赛事主办** : bi0s (https://ctftime.org/team/662)  
+            **添加日历** : https://ctftime.org/event/3480.ics  
             
