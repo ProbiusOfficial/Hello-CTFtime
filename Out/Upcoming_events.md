@@ -45,6 +45,15 @@ comments: true
     **赛事主办** : bi0s (https://ctftime.org/team/662)  
     **添加日历** : https://ctftime.org/event/3480.ics  
     
+??? Quote "[Human vs Machine 01](https://ctf.openpandora.tech/)"  
+    [![](){ width="200" align=left }](https://ctf.openpandora.tech/)  
+    **比赛名称** : [Human vs Machine 01](https://ctf.openpandora.tech/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : Little Hot Peppers (https://ctftime.org/team/454278)  
+    **添加日历** : https://ctftime.org/event/3519.ics  
+    
 ??? Quote "[niteCTF 2026](https://nitectf.cryptonitemit.in/)"  
     [![](https://ctftime.org/media/events/nitectf_logo.png){ width="200" align=left }](https://nitectf.cryptonitemit.in/)  
     **比赛名称** : [niteCTF 2026](https://nitectf.cryptonitemit.in/)  
@@ -80,6 +89,15 @@ comments: true
     **比赛权重** : 22.90  
     **赛事主办** : sarrus (https://ctftime.org/team/393723)  
     **添加日历** : https://ctftime.org/event/3475.ics  
+    
+??? Quote "[Securinets CTF Finals 2026](https://ctf.securinets.tn/)"  
+    [![](https://ctftime.org/media/events/logo_141.png){ width="200" align=left }](https://ctf.securinets.tn/)  
+    **比赛名称** : [Securinets CTF Finals 2026](https://ctf.securinets.tn/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : Securinets (https://ctftime.org/team/5084)  
+    **添加日历** : https://ctftime.org/event/3520.ics  
     
 ??? Quote "[Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)"  
     [![](https://ctftime.org/media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png){ width="200" align=left }](https://www.cyber-ninja-ctf.fr/)  
@@ -127,7 +145,7 @@ comments: true
     **添加日历** : https://ctftime.org/event/3516.ics  
     
 ??? Quote "[THE FINAL EXPLOIT CTF 2026—QUALIFIERS](https://voidteamjo.com/)"  
-    [![](https://ctftime.org/media/events/Neon_CTF_Qualifiers__The_Final_Exploit.png){ width="200" align=left }](https://voidteamjo.com/)  
+    [![](https://ctftime.org/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png){ width="200" align=left }](https://voidteamjo.com/)  
     **比赛名称** : [THE FINAL EXPLOIT CTF 2026—QUALIFIERS](https://voidteamjo.com/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8  

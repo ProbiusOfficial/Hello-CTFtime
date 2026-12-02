@@ -17,6 +17,15 @@ comments: true
     **赛事主办** : CTF7 (https://ctftime.org/team/445464)  
     **添加日历** : https://ctftime.org/event/3510.ics  
     
+??? Quote "[m0leCon 2027 Beginner CTF](https://2027.beginner.m0lecon.it/)"  
+    [![](){ width="200" align=left }](https://2027.beginner.m0lecon.it/)  
+    **比赛名称** : [m0leCon 2027 Beginner CTF](https://2027.beginner.m0lecon.it/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-11-28 21:00:00 - 2026-11-29 02:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : pwnthem0le (https://ctftime.org/team/60467)  
+    **添加日历** : https://ctftime.org/event/3521.ics  
+    
 ??? Quote "[CyberNSK2027-Qualifier](https://quals.sslctf.ru/)"  
     [![](https://ctftime.org/media/events/photo_2024-09-18_12-55-46_4.jpg){ width="200" align=left }](https://quals.sslctf.ru/)  
     **比赛名称** : [CyberNSK2027-Qualifier](https://quals.sslctf.ru/)  
@@ -898,13 +907,4 @@ comments: true
     **比赛权重** : 0.00  
     **赛事主办** : haruulzangi-organizers (https://ctftime.org/team/266812)  
     **添加日历** : https://ctftime.org/event/3379.ics  
-    
-??? Quote "[z0d1ak CTF Qualifiers](https://ctf.z0d1ak.org/)"  
-    [![](https://ctftime.org/media/events/Zodiak_CTF_Logo.png){ width="200" align=left }](https://ctf.z0d1ak.org/)  
-    **比赛名称** : [z0d1ak CTF Qualifiers](https://ctf.z0d1ak.org/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-08-22 00:00:00 - 2026-08-23 12:00:00 UTC+8  
-    **比赛权重** : 25.00  
-    **赛事主办** : z0d1ak (https://ctftime.org/team/373452)  
-    **添加日历** : https://ctftime.org/event/3370.ics  
     
