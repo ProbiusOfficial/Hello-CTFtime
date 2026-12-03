@@ -1,15 +1,6 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)"  
-            [![](){ width="200" align=left }](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)  
-            **比赛名称** : [2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)  
-            **比赛形式** : Hack quest  
-            **比赛时间** : 2026-12-03 12:00:00 - 2026-12-06 12:00:00 UTC+8  
-            **比赛权重** : 0.00  
-            **赛事主办** : LoveFromMimic (https://ctftime.org/team/364644)  
-            **添加日历** : https://ctftime.org/event/3509.ics  
-            
         ??? Quote "[TUCTF 2026](https://tuctf.com/)"  
             [![](https://ctftime.org/media/events/tuctf.png){ width="200" align=left }](https://tuctf.com/)  
             **比赛名称** : [TUCTF 2026](https://tuctf.com/)  
@@ -36,4 +27,13 @@
             **比赛权重** : 79.51  
             **赛事主办** : bi0s (https://ctftime.org/team/662)  
             **添加日历** : https://ctftime.org/event/3480.ics  
+            
+        ??? Quote "[Human vs Machine 01](https://ctf.openpandora.tech/)"  
+            [![](){ width="200" align=left }](https://ctf.openpandora.tech/)  
+            **比赛名称** : [Human vs Machine 01](https://ctf.openpandora.tech/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8  
+            **比赛权重** : 0.00  
+            **赛事主办** : Little Hot Peppers (https://ctftime.org/team/454278)  
+            **添加日历** : https://ctftime.org/event/3519.ics  
             
