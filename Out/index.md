@@ -82,6 +82,15 @@
                 **赛事主办** : sarrus (https://ctftime.org/team/393723)  
                 **添加日历** : https://ctftime.org/event/3475.ics  
                 
+            ??? Quote "[Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)"  
+                [![](https://ctftime.org/media/events/2352090.png){ width="200" align=left }](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
+                **比赛名称** : [Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2026-12-18 22:00:00 - 2026-12-19 00:00:00 UTC+8  
+                **比赛权重** : 0.00  
+                **赛事主办** : OffSec UAE Chapter (https://ctftime.org/team/457856)  
+                **添加日历** : https://ctftime.org/event/3523.ics  
+                
             ??? Quote "[Securinets CTF Finals 2026](https://ctf.securinets.tn/)"  
                 [![](https://ctftime.org/media/events/logo_141.png){ width="200" align=left }](https://ctf.securinets.tn/)  
                 **比赛名称** : [Securinets CTF Finals 2026](https://ctf.securinets.tn/)  
@@ -136,9 +145,9 @@
                 **赛事主办** : pothloe cft (https://ctftime.org/team/454659)  
                 **添加日历** : https://ctftime.org/event/3516.ics  
                 
-            ??? Quote "[THE FINAL EXPLOIT CTF 2026—QUALIFIERS](https://voidteamjo.com/)"  
+            ??? Quote "[THE FINAL EXPLOIT CTF 2026- QUALIFIERS](https://voidteamjo.com/)"  
                 [![](https://ctftime.org/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png){ width="200" align=left }](https://voidteamjo.com/)  
-                **比赛名称** : [THE FINAL EXPLOIT CTF 2026—QUALIFIERS](https://voidteamjo.com/)  
+                **比赛名称** : [THE FINAL EXPLOIT CTF 2026- QUALIFIERS](https://voidteamjo.com/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8  
                 **比赛权重** : 0.00  
@@ -162,6 +171,15 @@
                 **比赛权重** : 50.00  
                 **赛事主办** : UofTCTF (https://ctftime.org/team/139261)  
                 **添加日历** : https://ctftime.org/event/3508.ics  
+                
+            ??? Quote "[2027 Embedded Capture the Flag](https://ectf.mitre.org/)"  
+                [![](){ width="200" align=left }](https://ectf.mitre.org/)  
+                **比赛名称** : [2027 Embedded Capture the Flag](https://ectf.mitre.org/)  
+                **比赛形式** : Attack-Defense  
+                **比赛时间** : 2027-01-21 01:00:00 - 2027-04-15 00:00:00 UTC+8  
+                **比赛权重** : 0  
+                **赛事主办** : ectfmitre (https://ctftime.org/team/87292)  
+                **添加日历** : https://ctftime.org/event/3527.ics  
                 
             ??? Quote "[LA CTF 2027](https://lac.tf/)"  
                 [![](){ width="200" align=left }](https://lac.tf/)  
