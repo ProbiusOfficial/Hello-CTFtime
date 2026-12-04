@@ -9,24 +9,6 @@ comments: true
 
 ## 国际赛事
 
-??? Quote "[TUCTF 2026](https://tuctf.com/)"  
-    [![](https://ctftime.org/media/events/tuctf.png){ width="200" align=left }](https://tuctf.com/)  
-    **比赛名称** : [TUCTF 2026](https://tuctf.com/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-12-04 18:00:00 - 2026-12-07 02:00:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : ascii overflow (https://ctftime.org/team/15360)  
-    **添加日历** : https://ctftime.org/event/3518.ics  
-    
-??? Quote "[x3CTF 2026](https://x3c.tf/)"  
-    [![](https://ctftime.org/media/events/x3_26_logo_square_v2.png){ width="200" align=left }](https://x3c.tf/)  
-    **比赛名称** : [x3CTF 2026](https://x3c.tf/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-12-05 02:00:00 - 2026-12-07 02:00:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : x3CTF (https://ctftime.org/team/309820)  
-    **添加日历** : https://ctftime.org/event/3450.ics  
-    
 ??? Quote "[bi0sCTF 2026](https://ctf.bi0s.in/)"  
     [![](https://ctftime.org/media/events/dark-logo_1.png){ width="200" align=left }](https://ctf.bi0s.in/)  
     **比赛名称** : [bi0sCTF 2026](https://ctf.bi0s.in/)  
@@ -179,6 +161,15 @@ comments: true
     **比赛权重** : 0  
     **赛事主办** : ectfmitre (https://ctftime.org/team/87292)  
     **添加日历** : https://ctftime.org/event/3527.ics  
+    
+??? Quote "[Rawstrix CTF 2027](https://rawstrix.com/ctf/)"  
+    [![](https://ctftime.org/media/events/rawstrix-app-icon-dark-square-1024_3.png){ width="200" align=left }](https://rawstrix.com/ctf/)  
+    **比赛名称** : [Rawstrix CTF 2027](https://rawstrix.com/ctf/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-01-26 12:30:00 - 2027-01-27 12:30:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : Rawstrix (https://ctftime.org/team/457896)  
+    **添加日历** : https://ctftime.org/event/3530.ics  
     
 ??? Quote "[LA CTF 2027](https://lac.tf/)"  
     [![](){ width="200" align=left }](https://lac.tf/)  
