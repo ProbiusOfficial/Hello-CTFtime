@@ -1,15 +1,6 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[bi0sCTF 2026](https://ctf.bi0s.in/)"  
-            [![](https://ctftime.org/media/events/dark-logo_1.png){ width="200" align=left }](https://ctf.bi0s.in/)  
-            **比赛名称** : [bi0sCTF 2026](https://ctf.bi0s.in/)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-12-05 13:00:00 - 2026-12-07 01:00:00 UTC+8  
-            **比赛权重** : 79.51  
-            **赛事主办** : bi0s (https://ctftime.org/team/662)  
-            **添加日历** : https://ctftime.org/event/3480.ics  
-            
         ??? Quote "[Human vs Machine 01](https://ctf.openpandora.tech/)"  
             [![](){ width="200" align=left }](https://ctf.openpandora.tech/)  
             **比赛名称** : [Human vs Machine 01](https://ctf.openpandora.tech/)  
@@ -36,4 +27,13 @@
             **比赛权重** : 0  
             **赛事主办** : SanguineChameleon (https://ctftime.org/team/453781)  
             **添加日历** : https://ctftime.org/event/3498.ics  
+            
+        ??? Quote "[OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)"  
+            [![](){ width="200" align=left }](https://www.oteria-cyber-cup.fr/)  
+            **比赛名称** : [OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-12 17:00:00 - 2026-12-13 01:00:00 UTC+8  
+            **比赛权重** : 0  
+            **赛事主办** : OteriHack (https://ctftime.org/team/190074)  
+            **添加日历** : https://ctftime.org/event/3505.ics  
             
