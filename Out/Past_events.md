@@ -49,7 +49,7 @@ comments: true
     **比赛名称** : [L3m0n CTF 2026 (Quals)](https://l3m0nctf.xyz/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-11-28 12:30:00 - 2026-11-29 00:30:00 UTC+8  
-    **比赛权重** : 0  
+    **比赛权重** : 24.92  
     **赛事主办** : L3m0n CTF (https://ctftime.org/team/417627)  
     **添加日历** : https://ctftime.org/event/3485.ics  
     
@@ -67,7 +67,7 @@ comments: true
     **比赛名称** : [N0v4CTF 2026](https://n0v4ctf.devs.surf/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-11-28 01:00:00 - 2026-11-29 01:00:00 UTC+8  
-    **比赛权重** : 0  
+    **比赛权重** : 22.69  
     **赛事主办** : NovaRun (https://ctftime.org/team/435904)  
     **添加日历** : https://ctftime.org/event/3512.ics  
     

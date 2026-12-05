@@ -10,15 +10,6 @@
         === "国内赛事"
     
         === "国外赛事"
-            ??? Quote "[Human vs Machine 01](https://ctf.openpandora.tech/)"  
-                [![](){ width="200" align=left }](https://ctf.openpandora.tech/)  
-                **比赛名称** : [Human vs Machine 01](https://ctf.openpandora.tech/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8  
-                **比赛权重** : 0.00  
-                **赛事主办** : Little Hot Peppers (https://ctftime.org/team/454278)  
-                **添加日历** : https://ctftime.org/event/3519.ics  
-                
             ??? Quote "[niteCTF 2026](https://nitectf.cryptonitemit.in/)"  
                 [![](https://ctftime.org/media/events/nitectf_logo.png){ width="200" align=left }](https://nitectf.cryptonitemit.in/)  
                 **比赛名称** : [niteCTF 2026](https://nitectf.cryptonitemit.in/)  
@@ -239,6 +230,15 @@
                 **赛事主办** : bi0s (https://ctftime.org/team/662)  
                 **添加日历** : https://ctftime.org/event/3480.ics  
                 
+            ??? Quote "[Human vs Machine 01](https://ctf.openpandora.tech/)"  
+                [![](){ width="200" align=left }](https://ctf.openpandora.tech/)  
+                **比赛名称** : [Human vs Machine 01](https://ctf.openpandora.tech/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8  
+                **比赛权重** : 0  
+                **赛事主办** : Little Hot Peppers (https://ctftime.org/team/454278)  
+                **添加日历** : https://ctftime.org/event/3519.ics  
+                
     === "*已经结束*"
         === "国内赛事"
     
@@ -284,7 +284,7 @@
                 **比赛名称** : [L3m0n CTF 2026 (Quals)](https://l3m0nctf.xyz/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-11-28 12:30:00 - 2026-11-29 00:30:00 UTC+8  
-                **比赛权重** : 0  
+                **比赛权重** : 24.92  
                 **赛事主办** : L3m0n CTF (https://ctftime.org/team/417627)  
                 **添加日历** : https://ctftime.org/event/3485.ics  
                 
@@ -302,7 +302,7 @@
                 **比赛名称** : [N0v4CTF 2026](https://n0v4ctf.devs.surf/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-11-28 01:00:00 - 2026-11-29 01:00:00 UTC+8  
-                **比赛权重** : 0  
+                **比赛权重** : 22.69  
                 **赛事主办** : NovaRun (https://ctftime.org/team/435904)  
                 **添加日历** : https://ctftime.org/event/3512.ics  
                 

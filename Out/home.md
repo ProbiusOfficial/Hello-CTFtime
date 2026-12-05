@@ -1,15 +1,6 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[Human vs Machine 01](https://ctf.openpandora.tech/)"  
-            [![](){ width="200" align=left }](https://ctf.openpandora.tech/)  
-            **比赛名称** : [Human vs Machine 01](https://ctf.openpandora.tech/)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8  
-            **比赛权重** : 0.00  
-            **赛事主办** : Little Hot Peppers (https://ctftime.org/team/454278)  
-            **添加日历** : https://ctftime.org/event/3519.ics  
-            
         ??? Quote "[niteCTF 2026](https://nitectf.cryptonitemit.in/)"  
             [![](https://ctftime.org/media/events/nitectf_logo.png){ width="200" align=left }](https://nitectf.cryptonitemit.in/)  
             **比赛名称** : [niteCTF 2026](https://nitectf.cryptonitemit.in/)  
@@ -36,4 +27,13 @@
             **比赛权重** : 0  
             **赛事主办** : OteriHack (https://ctftime.org/team/190074)  
             **添加日历** : https://ctftime.org/event/3505.ics  
+            
+        ??? Quote "[BSides Algiers 2026](https://shellmates.club/)"  
+            [![](https://ctftime.org/media/events/image_1.jpg){ width="200" align=left }](https://shellmates.club/)  
+            **比赛名称** : [BSides Algiers 2026](https://shellmates.club/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-18 03:00:00 - 2026-12-19 15:00:00 UTC+8  
+            **比赛权重** : 22.90  
+            **赛事主办** : sarrus (https://ctftime.org/team/393723)  
+            **添加日历** : https://ctftime.org/event/3475.ics  
             
