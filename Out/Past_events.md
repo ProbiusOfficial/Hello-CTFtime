@@ -76,7 +76,7 @@ comments: true
     **比赛名称** : [RedReaper CTF](https://qualification.redx.site/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-11-27 19:00:00 - 2026-11-28 03:00:00 UTC+8  
-    **比赛权重** : 0  
+    **比赛权重** : 23.97  
     **赛事主办** : RedReaper (https://ctftime.org/team/453520)  
     **添加日历** : https://ctftime.org/event/3502.ics  
     
