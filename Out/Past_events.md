@@ -8,6 +8,15 @@ comments: true
 
 
 ## 国际赛事
+??? Quote "[2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)"  
+    [![](){ width="200" align=left }](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)  
+    **比赛名称** : [2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)  
+    **比赛形式** : Hack quest  
+    **比赛时间** : 2026-12-03 12:00:00 - 2026-12-06 12:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : LoveFromMimic (https://ctftime.org/team/364644)  
+    **添加日历** : https://ctftime.org/event/3509.ics  
+    
 ??? Quote "[BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)"  
     [![](https://ctftime.org/media/events/9f419586e0dedbff0130e6f487ddc54c_1.png){ width="200" align=left }](https://blackhatmea.com/capture-the-flag)  
     **比赛名称** : [BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)  
@@ -898,13 +907,4 @@ comments: true
     **比赛权重** : 25.00  
     **赛事主办** : Group 0x1A (https://ctftime.org/team/418959)  
     **添加日历** : https://ctftime.org/event/3400.ics  
-    
-??? Quote "[$N1PH€RS 3.0 CTF](https://stjctf2026.tamilctf.com/)"  
-    [![](https://ctftime.org/media/events/Ex0rcists_logo.jpg){ width="200" align=left }](https://stjctf2026.tamilctf.com/)  
-    **比赛名称** : [$N1PH€RS 3.0 CTF](https://stjctf2026.tamilctf.com/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-08-22 11:15:00 - 2026-08-22 19:15:00 UTC+8  
-    **比赛权重** : 25.00  
-    **赛事主办** : Ex0rcists (https://ctftime.org/team/311156)  
-    **添加日历** : https://ctftime.org/event/3397.ics  
     
