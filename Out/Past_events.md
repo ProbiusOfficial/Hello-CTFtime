@@ -8,6 +8,33 @@ comments: true
 
 
 ## 国际赛事
+??? Quote "[bi0sCTF 2026](https://ctf.bi0s.in/)"  
+    [![](https://ctftime.org/media/events/dark-logo_1.png){ width="200" align=left }](https://ctf.bi0s.in/)  
+    **比赛名称** : [bi0sCTF 2026](https://ctf.bi0s.in/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-05 13:00:00 - 2026-12-07 01:00:00 UTC+8  
+    **比赛权重** : 79.51  
+    **赛事主办** : bi0s (https://ctftime.org/team/662)  
+    **添加日历** : https://ctftime.org/event/3480.ics  
+    
+??? Quote "[x3CTF 2026](https://x3c.tf/)"  
+    [![](https://ctftime.org/media/events/x3_26_logo_square_v2.png){ width="200" align=left }](https://x3c.tf/)  
+    **比赛名称** : [x3CTF 2026](https://x3c.tf/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-05 02:00:00 - 2026-12-07 02:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : x3CTF (https://ctftime.org/team/309820)  
+    **添加日历** : https://ctftime.org/event/3450.ics  
+    
+??? Quote "[TUCTF 2026](https://tuctf.com/)"  
+    [![](https://ctftime.org/media/events/tuctf.png){ width="200" align=left }](https://tuctf.com/)  
+    **比赛名称** : [TUCTF 2026](https://tuctf.com/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-04 18:00:00 - 2026-12-07 02:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : ascii overflow (https://ctftime.org/team/15360)  
+    **添加日历** : https://ctftime.org/event/3518.ics  
+    
 ??? Quote "[2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)"  
     [![](){ width="200" align=left }](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)  
     **比赛名称** : [2026 Qiangwang Challenge on Cyber Mimic Defense Finals](https://nest.pmlabs.com.cn/en/events/qiangwang-9/registration)  
@@ -31,7 +58,7 @@ comments: true
     **比赛名称** : [Black Hat India 2026 Official CTF](https://ctf.blackhat-india.com/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-11-28 22:00:00 - 2026-11-29 22:00:00 UTC+8  
-    **比赛权重** : 0  
+    **比赛权重** : 0.00  
     **赛事主办** : CTF7 (https://ctftime.org/team/445464)  
     **添加日历** : https://ctftime.org/event/3510.ics  
     
@@ -611,6 +638,15 @@ comments: true
     **赛事主办** : D Asset Inc. (https://ctftime.org/team/310109)  
     **添加日历** : https://ctftime.org/event/3417.ics  
     
+??? Quote "[Pointer Overflow CTF - 2026](https://pointeroverflowctf.com/)"  
+    [![](https://ctftime.org/media/events/logo-mini.png){ width="200" align=left }](https://pointeroverflowctf.com/)  
+    **比赛名称** : [Pointer Overflow CTF - 2026](https://pointeroverflowctf.com/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-09-27 22:00:00 - 2026-12-06 22:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : UWSP Pointers (https://ctftime.org/team/231536)  
+    **添加日历** : https://ctftime.org/event/3020.ics  
+    
 ??? Quote "[SunshineCTF 2026](https://sunshinectf.org/)"  
     [![](https://ctftime.org/media/events/sunshinectf25_logo.png){ width="200" align=left }](https://sunshinectf.org/)  
     **比赛名称** : [SunshineCTF 2026](https://sunshinectf.org/)  
@@ -871,40 +907,4 @@ comments: true
     **比赛权重** : 8.10  
     **赛事主办** : SAFCSP (https://ctftime.org/team/54707)  
     **添加日历** : https://ctftime.org/event/3385.ics  
-    
-??? Quote "[COMPFEST CTF 2026](https://mirror-ctf.compfest.id/)"  
-    [![](){ width="200" align=left }](https://mirror-ctf.compfest.id/)  
-    **比赛名称** : [COMPFEST CTF 2026](https://mirror-ctf.compfest.id/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-08-29 08:00:00 - 2026-08-30 08:00:00 UTC+8  
-    **比赛权重** : 96.00  
-    **赛事主办** : CSUI (https://ctftime.org/team/70551)  
-    **添加日历** : https://ctftime.org/event/3290.ics  
-    
-??? Quote "[PECAN+ CTF 2026](https://pecanplus.org/)"  
-    [![](https://ctftime.org/media/events/pecanlogo_1.png){ width="200" align=left }](https://pecanplus.org/)  
-    **比赛名称** : [PECAN+ CTF 2026](https://pecanplus.org/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-08-23 09:00:00 - 2026-08-23 13:00:00 UTC+8  
-    **比赛权重** : 0  
-    **赛事主办** : PECAN+ (https://ctftime.org/team/250009)  
-    **添加日历** : https://ctftime.org/event/3411.ics  
-    
-??? Quote "[TallDwarf Hosting: Hosting Takeover](https://ctf.talldwarfhosting.com/)"  
-    [![](https://ctftime.org/media/events/logo_135.png){ width="200" align=left }](https://ctf.talldwarfhosting.com/)  
-    **比赛名称** : [TallDwarf Hosting: Hosting Takeover](https://ctf.talldwarfhosting.com/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-08-22 16:00:00 - 2026-08-24 04:00:00 UTC+8  
-    **比赛权重** : 25.00  
-    **赛事主办** : TallDwarf Hosting (https://ctftime.org/team/443103)  
-    **添加日历** : https://ctftime.org/event/3394.ics  
-    
-??? Quote "[E0F CTF](https://ctf.e0f.team/)"  
-    [![](https://ctftime.org/media/events/eofctff.png){ width="200" align=left }](https://ctf.e0f.team/)  
-    **比赛名称** : [E0F CTF](https://ctf.e0f.team/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-08-22 15:00:00 - 2026-08-23 15:00:00 UTC+8  
-    **比赛权重** : 25.00  
-    **赛事主办** : Group 0x1A (https://ctftime.org/team/418959)  
-    **添加日历** : https://ctftime.org/event/3400.ics  
     
