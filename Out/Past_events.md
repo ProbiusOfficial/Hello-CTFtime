@@ -8,6 +8,15 @@ comments: true
 
 
 ## 国际赛事
+??? Quote "[Human vs Machine 01](https://ctf.openpandora.tech/)"  
+    [![](){ width="200" align=left }](https://ctf.openpandora.tech/)  
+    **比赛名称** : [Human vs Machine 01](https://ctf.openpandora.tech/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-06 02:00:00 - 2026-12-07 14:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : Little Hot Peppers (https://ctftime.org/team/454278)  
+    **添加日历** : https://ctftime.org/event/3519.ics  
+    
 ??? Quote "[bi0sCTF 2026](https://ctf.bi0s.in/)"  
     [![](https://ctftime.org/media/events/dark-logo_1.png){ width="200" align=left }](https://ctf.bi0s.in/)  
     **比赛名称** : [bi0sCTF 2026](https://ctf.bi0s.in/)  
@@ -898,13 +907,4 @@ comments: true
     **比赛权重** : 90.53  
     **赛事主办** : ASIS (https://ctftime.org/team/4140)  
     **添加日历** : https://ctftime.org/event/3033.ics  
-    
-??? Quote "[BlackHat MEA CTF Qualification 2026](https://blackhatmea.com/capture-the-flag)"  
-    [![](https://ctftime.org/media/events/9f419586e0dedbff0130e6f487ddc54c.png){ width="200" align=left }](https://blackhatmea.com/capture-the-flag)  
-    **比赛名称** : [BlackHat MEA CTF Qualification 2026](https://blackhatmea.com/capture-the-flag)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-08-29 15:00:00 - 2026-08-30 15:00:00 UTC+8  
-    **比赛权重** : 8.10  
-    **赛事主办** : SAFCSP (https://ctftime.org/team/54707)  
-    **添加日历** : https://ctftime.org/event/3385.ics  
     
