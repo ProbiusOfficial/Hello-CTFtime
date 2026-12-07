@@ -27,6 +27,15 @@ comments: true
     **赛事主办** : SanguineChameleon (https://ctftime.org/team/453781)  
     **添加日历** : https://ctftime.org/event/3498.ics  
     
+??? Quote "[L3m0n CTF 2026 (Finals)](https://l3m0nctf.xyz/)"  
+    [![](https://ctftime.org/media/events/logo_5.jpeg){ width="200" align=left }](https://l3m0nctf.xyz/)  
+    **比赛名称** : [L3m0n CTF 2026 (Finals)](https://l3m0nctf.xyz/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-12 12:30:00 - 2026-12-13 12:30:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : L3m0n CTF (https://ctftime.org/team/417627)  
+    **添加日历** : https://ctftime.org/event/3532.ics  
+    
 ??? Quote "[OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)"  
     [![](){ width="200" align=left }](https://www.oteria-cyber-cup.fr/)  
     **比赛名称** : [OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)  
@@ -35,6 +44,15 @@ comments: true
     **比赛权重** : 0  
     **赛事主办** : OteriHack (https://ctftime.org/team/190074)  
     **添加日历** : https://ctftime.org/event/3505.ics  
+    
+??? Quote "[SecurITy Challenge - VianuCTF 2026 Qualifiers](https://vianuhack.club/)"  
+    [![](https://ctftime.org/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2.png){ width="200" align=left }](https://vianuhack.club/)  
+    **比赛名称** : [SecurITy Challenge - VianuCTF 2026 Qualifiers](https://vianuhack.club/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-12 18:00:00 - 2026-12-13 18:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : vianu_hack (https://ctftime.org/team/379530)  
+    **添加日历** : https://ctftime.org/event/3524.ics  
     
 ??? Quote "[BSides Algiers 2026](https://shellmates.club/)"  
     [![](https://ctftime.org/media/events/image_1.jpg){ width="200" align=left }](https://shellmates.club/)  
@@ -144,6 +162,15 @@ comments: true
     **赛事主办** : ectfmitre (https://ctftime.org/team/87292)  
     **添加日历** : https://ctftime.org/event/3527.ics  
     
+??? Quote "[SecurITy Challenge - VianuCTF 2026 Finals](https://vianuhack.club/)"  
+    [![](https://ctftime.org/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2_1.png){ width="200" align=left }](https://vianuhack.club/)  
+    **比赛名称** : [SecurITy Challenge - VianuCTF 2026 Finals](https://vianuhack.club/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-01-23 17:00:00 - 2027-01-23 17:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : vianu_hack (https://ctftime.org/team/379530)  
+    **添加日历** : https://ctftime.org/event/3525.ics  
+    
 ??? Quote "[Rawstrix CTF 2027](https://rawstrix.com/ctf/)"  
     [![](https://ctftime.org/media/events/rawstrix-app-icon-dark-square-1024_3.png){ width="200" align=left }](https://rawstrix.com/ctf/)  
     **比赛名称** : [Rawstrix CTF 2027](https://rawstrix.com/ctf/)  
@@ -153,6 +180,15 @@ comments: true
     **赛事主办** : Rawstrix (https://ctftime.org/team/457896)  
     **添加日历** : https://ctftime.org/event/3530.ics  
     
+??? Quote "[BITSCTF 2027](https://ctf.bitskrieg.in/)"  
+    [![](https://ctftime.org/media/events/logo_wsap.jpeg){ width="200" align=left }](https://ctf.bitskrieg.in/)  
+    **比赛名称** : [BITSCTF 2027](https://ctf.bitskrieg.in/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-02-05 14:30:00 - 2027-02-07 14:30:00 UTC+8  
+    **比赛权重** : 28.32  
+    **赛事主办** : BITSkrieg (https://ctftime.org/team/22310)  
+    **添加日历** : https://ctftime.org/event/3533.ics  
+    
 ??? Quote "[LA CTF 2027](https://lac.tf/)"  
     [![](){ width="200" align=left }](https://lac.tf/)  
     **比赛名称** : [LA CTF 2027](https://lac.tf/)  
@@ -161,6 +197,24 @@ comments: true
     **比赛权重** : 75.96  
     **赛事主办** : PBR (https://ctftime.org/team/185636)  
     **添加日历** : https://ctftime.org/event/3515.ics  
+    
+??? Quote "[NullOrigin CTF Qualifier 2027: Space Edition](https://cyberhx.com/events/beyond-the-earth)"  
+    [![](https://ctftime.org/media/events/Screenshot_From_2026-12-04_00-10-21.png){ width="200" align=left }](https://cyberhx.com/events/beyond-the-earth)  
+    **比赛名称** : [NullOrigin CTF Qualifier 2027: Space Edition](https://cyberhx.com/events/beyond-the-earth)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-02-27 12:30:00 - 2027-02-28 00:30:00 UTC+8  
+    **比赛权重** : 25.00  
+    **赛事主办** : CyberXoX (https://ctftime.org/team/374041)  
+    **添加日历** : https://ctftime.org/event/3528.ics  
+    
+??? Quote "[EHAX CTF 2027](https://ctf.ehax.in/)"  
+    [![](https://ctftime.org/media/events/EHAX_LOGO.png){ width="200" align=left }](https://ctf.ehax.in/)  
+    **比赛名称** : [EHAX CTF 2027](https://ctf.ehax.in/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-02-27 14:30:00 - 2027-03-01 02:30:00 UTC+8  
+    **比赛权重** : 31.47  
+    **赛事主办** : EHAX (https://ctftime.org/team/270643)  
+    **添加日历** : https://ctftime.org/event/3522.ics  
     
 ??? Quote "[JerseyCTF VII](https://ctf.jerseyctf.com/)"  
     [![](https://ctftime.org/media/events/mono-side-jerseyctf.png){ width="200" align=left }](https://ctf.jerseyctf.com/)  
