@@ -10,15 +10,6 @@
         === "国内赛事"
     
         === "国外赛事"
-            ??? Quote "[niteCTF 2026](https://nitectf.cryptonitemit.in/)"  
-                [![](https://ctftime.org/media/events/nitectf_logo.png){ width="200" align=left }](https://nitectf.cryptonitemit.in/)  
-                **比赛名称** : [niteCTF 2026](https://nitectf.cryptonitemit.in/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-12-11 20:00:00 - 2026-12-13 20:00:00 UTC+8  
-                **比赛权重** : 59.00  
-                **赛事主办** : Cryptonite (https://ctftime.org/team/62713)  
-                **添加日历** : https://ctftime.org/event/3367.ics  
-                
             ??? Quote "[Leo's 20th Birthday Bash](https://dmoj.ca/contest/leo20)"  
                 [![](https://ctftime.org/media/events/this-is-not-a-clue.png){ width="200" align=left }](https://dmoj.ca/contest/leo20)  
                 **比赛名称** : [Leo's 20th Birthday Bash](https://dmoj.ca/contest/leo20)  
@@ -239,7 +230,15 @@
         === "国内赛事"
     
         === "国外赛事"
-    
+            ??? Quote "[niteCTF 2026](https://nitectf.cryptonitemit.in/)"  
+                [![](https://ctftime.org/media/events/nitectf_logo.png){ width="200" align=left }](https://nitectf.cryptonitemit.in/)  
+                **比赛名称** : [niteCTF 2026](https://nitectf.cryptonitemit.in/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2026-12-11 20:00:00 - 2026-12-13 20:00:00 UTC+8  
+                **比赛权重** : 59.00  
+                **赛事主办** : Cryptonite (https://ctftime.org/team/62713)  
+                **添加日历** : https://ctftime.org/event/3367.ics  
+                
     === "*已经结束*"
         === "国内赛事"
     
