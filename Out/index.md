@@ -294,7 +294,7 @@
                 **比赛名称** : [BlackHat MEA CTF Final 2026](https://blackhatmea.com/capture-the-flag)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-12-01 23:14:59 - 2026-12-03 23:14:59 UTC+8  
-                **比赛权重** : 0  
+                **比赛权重** : 0.00  
                 **赛事主办** : SAFCSP (https://ctftime.org/team/54707)  
                 **添加日历** : https://ctftime.org/event/3386.ics  
                 
