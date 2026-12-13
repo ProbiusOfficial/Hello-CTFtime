@@ -203,15 +203,6 @@
                 **赛事主办** : Cryptonite (https://ctftime.org/team/62713)  
                 **添加日历** : https://ctftime.org/event/3367.ics  
                 
-            ??? Quote "[Leo's 20th Birthday Bash](https://dmoj.ca/contest/leo20)"  
-                [![](https://ctftime.org/media/events/this-is-not-a-clue.png){ width="200" align=left }](https://dmoj.ca/contest/leo20)  
-                **比赛名称** : [Leo's 20th Birthday Bash](https://dmoj.ca/contest/leo20)  
-                **比赛形式** : Hack quest  
-                **比赛时间** : 2026-12-12 09:00:00 - 2026-12-13 09:00:00 UTC+8  
-                **比赛权重** : 0  
-                **赛事主办** : SanguineChameleon (https://ctftime.org/team/453781)  
-                **添加日历** : https://ctftime.org/event/3498.ics  
-                
             ??? Quote "[L3m0n CTF 2026 (Finals)](https://l3m0nctf.xyz/)"  
                 [![](https://ctftime.org/media/events/logo_5.jpeg){ width="200" align=left }](https://l3m0nctf.xyz/)  
                 **比赛名称** : [L3m0n CTF 2026 (Finals)](https://l3m0nctf.xyz/)  
@@ -220,15 +211,6 @@
                 **比赛权重** : 0.00  
                 **赛事主办** : L3m0n CTF (https://ctftime.org/team/417627)  
                 **添加日历** : https://ctftime.org/event/3532.ics  
-                
-            ??? Quote "[OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)"  
-                [![](){ width="200" align=left }](https://www.oteria-cyber-cup.fr/)  
-                **比赛名称** : [OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-12-12 17:00:00 - 2026-12-13 01:00:00 UTC+8  
-                **比赛权重** : 0  
-                **赛事主办** : OteriHack (https://ctftime.org/team/190074)  
-                **添加日历** : https://ctftime.org/event/3505.ics  
                 
             ??? Quote "[SecurITy Challenge - VianuCTF 2026 Qualifiers](https://vianuhack.club/)"  
                 [![](https://ctftime.org/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2.png){ width="200" align=left }](https://vianuhack.club/)  
@@ -243,6 +225,24 @@
         === "国内赛事"
     
         === "国外赛事"
+            ??? Quote "[OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)"  
+                [![](){ width="200" align=left }](https://www.oteria-cyber-cup.fr/)  
+                **比赛名称** : [OTERIA Cyber Cup #4](https://www.oteria-cyber-cup.fr/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2026-12-12 17:00:00 - 2026-12-13 01:00:00 UTC+8  
+                **比赛权重** : 0  
+                **赛事主办** : OteriHack (https://ctftime.org/team/190074)  
+                **添加日历** : https://ctftime.org/event/3505.ics  
+                
+            ??? Quote "[Leo's 20th Birthday Bash](https://dmoj.ca/contest/leo20)"  
+                [![](https://ctftime.org/media/events/this-is-not-a-clue.png){ width="200" align=left }](https://dmoj.ca/contest/leo20)  
+                **比赛名称** : [Leo's 20th Birthday Bash](https://dmoj.ca/contest/leo20)  
+                **比赛形式** : Hack quest  
+                **比赛时间** : 2026-12-12 09:00:00 - 2026-12-13 09:00:00 UTC+8  
+                **比赛权重** : 0  
+                **赛事主办** : SanguineChameleon (https://ctftime.org/team/453781)  
+                **添加日历** : https://ctftime.org/event/3498.ics  
+                
             ??? Quote "[Human vs Machine 01](https://ctf.openpandora.tech/)"  
                 [![](){ width="200" align=left }](https://ctf.openpandora.tech/)  
                 **比赛名称** : [Human vs Machine 01](https://ctf.openpandora.tech/)  
@@ -1124,22 +1124,4 @@
                 **比赛权重** : 0.00  
                 **赛事主办** : DiceGang (https://ctftime.org/team/109452)  
                 **添加日历** : https://ctftime.org/event/3416.ics  
-                
-            ??? Quote "[UND CyberHawks National CTF Competition 2026 Qualifiers](https://ctf.hackthebox.com/event/details/und-cyberhawks-national-ctf-competition-2026-qualifiers-3444)"  
-                [![](https://ctftime.org/media/events/banner_1.jpg){ width="200" align=left }](https://ctf.hackthebox.com/event/details/und-cyberhawks-national-ctf-competition-2026-qualifiers-3444)  
-                **比赛名称** : [UND CyberHawks National CTF Competition 2026 Qualifiers](https://ctf.hackthebox.com/event/details/und-cyberhawks-national-ctf-competition-2026-qualifiers-3444)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-08-29 22:00:00 - 2026-08-30 13:00:00 UTC+8  
-                **比赛权重** : 0  
-                **赛事主办** : UND CyberHawks (https://ctftime.org/team/439400)  
-                **添加日历** : https://ctftime.org/event/3347.ics  
-                
-            ??? Quote "[ASIS CTF Quals 2026](https://asisctf.com/)"  
-                [![](https://ctftime.org/media/events/asis_logo_1.png){ width="200" align=left }](https://asisctf.com/)  
-                **比赛名称** : [ASIS CTF Quals 2026](https://asisctf.com/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-08-29 22:00:00 - 2026-08-30 22:00:00 UTC+8  
-                **比赛权重** : 90.53  
-                **赛事主办** : ASIS (https://ctftime.org/team/4140)  
-                **添加日历** : https://ctftime.org/event/3033.ics  
                 
