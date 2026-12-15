@@ -9,9 +9,9 @@ comments: true
 
 ## 国际赛事
 
-??? Quote "[BSides Algiers 2026](https://shellmates.club/)"  
-    [![](https://ctftime.org/media/events/image_1.jpg){ width="200" align=left }](https://shellmates.club/)  
-    **比赛名称** : [BSides Algiers 2026](https://shellmates.club/)  
+??? Quote "[BSides Algiers 2026](https://bsides-algiers-2k26.shellmates.club/)"  
+    [![](https://ctftime.org/media/events/image_1.jpg){ width="200" align=left }](https://bsides-algiers-2k26.shellmates.club/)  
+    **比赛名称** : [BSides Algiers 2026](https://bsides-algiers-2k26.shellmates.club/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-12-18 03:00:00 - 2026-12-19 15:00:00 UTC+8  
     **比赛权重** : 22.90  
@@ -53,6 +53,15 @@ comments: true
     **比赛权重** : 77.38  
     **赛事主办** : InfoSecIITR (https://ctftime.org/team/16691)  
     **添加日历** : https://ctftime.org/event/3472.ics  
+    
+??? Quote "[Synchrony Infosec University Hackathon 2026](https://syfinfosechackathon.org/)"  
+    [![](){ width="200" align=left }](https://syfinfosechackathon.org/)  
+    **比赛名称** : [Synchrony Infosec University Hackathon 2026](https://syfinfosechackathon.org/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-20 08:00:00 - 2027-01-03 08:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : Synchrony Infosec University Hackathon (https://ctftime.org/team/412036)  
+    **添加日历** : https://ctftime.org/event/3537.ics  
     
 ??? Quote "[idktheCTF 2026](http://ctf.idktheflag.sh/)"  
     [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
@@ -99,6 +108,15 @@ comments: true
     **赛事主办** : GaianSpace (https://ctftime.org/team/373034)  
     **添加日历** : https://ctftime.org/event/3492.ics  
     
+??? Quote "[BearcatCTF 2027](https://bearcatctf.io/)"  
+    [![](https://ctftime.org/media/events/bearcat27_logo_1.png){ width="200" align=left }](https://bearcatctf.io/)  
+    **比赛名称** : [BearcatCTF 2027](https://bearcatctf.io/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-01-07 01:00:00 - 2027-01-08 01:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : Cyber@UC (https://ctftime.org/team/87727)  
+    **添加日历** : https://ctftime.org/event/3542.ics  
+    
 ??? Quote "[UofTCTF 2027](https://ctf.uoftctf.org/)"  
     [![](https://ctftime.org/media/events/7b576d2f44aeac3b063383d70b37d407.jpg){ width="200" align=left }](https://ctf.uoftctf.org/)  
     **比赛名称** : [UofTCTF 2027](https://ctf.uoftctf.org/)  
@@ -107,6 +125,15 @@ comments: true
     **比赛权重** : 50.00  
     **赛事主办** : UofTCTF (https://ctftime.org/team/139261)  
     **添加日历** : https://ctftime.org/event/3508.ics  
+    
+??? Quote "[JordanSec CTF 2027](https://ctf.jordansec.org/)"  
+    [![](https://ctftime.org/media/events/ee508b4ffc1461ffdd47b5506b942aac.jpg){ width="200" align=left }](https://ctf.jordansec.org/)  
+    **比赛名称** : [JordanSec CTF 2027](https://ctf.jordansec.org/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-01-15 20:00:00 - 2027-01-16 20:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : JordanSec (https://ctftime.org/team/260705)  
+    **添加日历** : https://ctftime.org/event/3514.ics  
     
 ??? Quote "[2027 Embedded Capture the Flag](https://ectf.mitre.org/)"  
     [![](){ width="200" align=left }](https://ectf.mitre.org/)  
