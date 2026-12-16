@@ -54,14 +54,14 @@ comments: true
     **赛事主办** : InfoSecIITR (https://ctftime.org/team/16691)  
     **添加日历** : https://ctftime.org/event/3472.ics  
     
-??? Quote "[Synchrony Infosec University Hackathon 2026](https://syfinfosechackathon.org/)"  
-    [![](){ width="200" align=left }](https://syfinfosechackathon.org/)  
-    **比赛名称** : [Synchrony Infosec University Hackathon 2026](https://syfinfosechackathon.org/)  
+??? Quote "[Sherlock'd CTF 2026 Qualifiers](https://sherlockdgdg.vercel.app/)"  
+    [![](https://ctftime.org/media/events/gdg-logo_21_1.png){ width="200" align=left }](https://sherlockdgdg.vercel.app/)  
+    **比赛名称** : [Sherlock'd CTF 2026 Qualifiers](https://sherlockdgdg.vercel.app/)  
     **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-12-20 08:00:00 - 2027-01-03 08:00:00 UTC+8  
-    **比赛权重** : 0  
-    **赛事主办** : Synchrony Infosec University Hackathon (https://ctftime.org/team/412036)  
-    **添加日历** : https://ctftime.org/event/3537.ics  
+    **比赛时间** : 2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : GDG RVCE (https://ctftime.org/team/450860)  
+    **添加日历** : https://ctftime.org/event/3543.ics  
     
 ??? Quote "[idktheCTF 2026](http://ctf.idktheflag.sh/)"  
     [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
@@ -135,6 +135,15 @@ comments: true
     **赛事主办** : JordanSec (https://ctftime.org/team/260705)  
     **添加日历** : https://ctftime.org/event/3514.ics  
     
+??? Quote "[Entropy CTF](https://ctf.rarebytehub.com/events/entropy)"  
+    [![](https://ctftime.org/media/events/rare-byte-hub_2.png){ width="200" align=left }](https://ctf.rarebytehub.com/events/entropy)  
+    **比赛名称** : [Entropy CTF](https://ctf.rarebytehub.com/events/entropy)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-01-16 20:00:00 - 2027-01-17 20:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : Rare Byte Hub (https://ctftime.org/team/445438)  
+    **添加日历** : https://ctftime.org/event/3544.ics  
+    
 ??? Quote "[2027 Embedded Capture the Flag](https://ectf.mitre.org/)"  
     [![](){ width="200" align=left }](https://ectf.mitre.org/)  
     **比赛名称** : [2027 Embedded Capture the Flag](https://ectf.mitre.org/)  
@@ -143,6 +152,15 @@ comments: true
     **比赛权重** : 0  
     **赛事主办** : ectfmitre (https://ctftime.org/team/87292)  
     **添加日历** : https://ctftime.org/event/3527.ics  
+    
+??? Quote "[QUESTCON CTF 2027](https://questcon.ctf7.com/)"  
+    [![](https://ctftime.org/media/events/Neon_Cyberpunk_QuestCon_Logo.png){ width="200" align=left }](https://questcon.ctf7.com/)  
+    **比赛名称** : [QUESTCON CTF 2027](https://questcon.ctf7.com/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-01-23 12:30:00 - 2027-01-24 12:30:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : OWASP_PCCOE-CORE (https://ctftime.org/team/206360)  
+    **添加日历** : https://ctftime.org/event/3545.ics  
     
 ??? Quote "[SecurITy Challenge - VianuCTF 2026 Finals](https://vianuhack.club/)"  
     [![](https://ctftime.org/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2_1.png){ width="200" align=left }](https://vianuhack.club/)  
