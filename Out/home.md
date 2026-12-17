@@ -1,9 +1,9 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[BSides Algiers 2026](https://bsides-algiers-2k26.shellmates.club/)"  
-            [![](https://ctftime.org/media/events/image_1.jpg){ width="200" align=left }](https://bsides-algiers-2k26.shellmates.club/)  
-            **比赛名称** : [BSides Algiers 2026](https://bsides-algiers-2k26.shellmates.club/)  
+        ??? Quote "[BSides Algiers 2026](https://bsides.shellmates.club/)"  
+            [![](https://ctftime.org/media/events/image_1.jpg){ width="200" align=left }](https://bsides.shellmates.club/)  
+            **比赛名称** : [BSides Algiers 2026](https://bsides.shellmates.club/)  
             **比赛形式** : Jeopardy  
             **比赛时间** : 2026-12-18 03:00:00 - 2026-12-19 15:00:00 UTC+8  
             **比赛权重** : 22.90  
