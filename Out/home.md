@@ -1,15 +1,6 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[BSides Algiers 2026](https://bsides.shellmates.club/)"  
-            [![](https://ctftime.org/media/events/image_1.jpg){ width="200" align=left }](https://bsides.shellmates.club/)  
-            **比赛名称** : [BSides Algiers 2026](https://bsides.shellmates.club/)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-12-18 03:00:00 - 2026-12-19 15:00:00 UTC+8  
-            **比赛权重** : 22.90  
-            **赛事主办** : sarrus (https://ctftime.org/team/393723)  
-            **添加日历** : https://ctftime.org/event/3475.ics  
-            
         ??? Quote "[Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)"  
             [![](https://ctftime.org/media/events/2352090.png){ width="200" align=left }](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
             **比赛名称** : [Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
@@ -36,4 +27,13 @@
             **比赛权重** : 0  
             **赛事主办** : OteriHack (https://ctftime.org/team/190074)  
             **添加日历** : https://ctftime.org/event/3490.ics  
+            
+        ??? Quote "[BackdoorCTF 2026](https://backdoor.infoseciitr.in/)"  
+            [![](https://ctftime.org/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png){ width="200" align=left }](https://backdoor.infoseciitr.in/)  
+            **比赛名称** : [BackdoorCTF 2026](https://backdoor.infoseciitr.in/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-19 20:00:00 - 2026-12-20 20:00:00 UTC+8  
+            **比赛权重** : 77.38  
+            **赛事主办** : InfoSecIITR (https://ctftime.org/team/16691)  
+            **添加日历** : https://ctftime.org/event/3472.ics  
             
