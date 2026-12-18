@@ -8,6 +8,15 @@ comments: true
 
 
 ## 国际赛事
+??? Quote "[Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)"  
+    [![](https://ctftime.org/media/events/2352090.png){ width="200" align=left }](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
+    **比赛名称** : [Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-18 22:00:00 - 2026-12-19 00:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : OffSec UAE Chapter (https://ctftime.org/team/457856)  
+    **添加日历** : https://ctftime.org/event/3523.ics  
+    
 ??? Quote "[SecurITy Challenge - VianuCTF 2026 Qualifiers](https://vianuhack.club/)"  
     [![](https://ctftime.org/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2.png){ width="200" align=left }](https://vianuhack.club/)  
     **比赛名称** : [SecurITy Challenge - VianuCTF 2026 Qualifiers](https://vianuhack.club/)  
@@ -898,13 +907,4 @@ comments: true
     **比赛权重** : 24.83  
     **赛事主办** : K17 (https://ctftime.org/team/17058)  
     **添加日历** : https://ctftime.org/event/3145.ics  
-    
-??? Quote "[SUNCTF 2026](https://www.sunwaycybersecurityclub.org/sunctf)"  
-    [![](https://ctftime.org/media/events/sunctfposter.jpg){ width="200" align=left }](https://www.sunwaycybersecurityclub.org/sunctf)  
-    **比赛名称** : [SUNCTF 2026](https://www.sunwaycybersecurityclub.org/sunctf)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-09-06 08:00:00 - 2026-09-06 17:00:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : Sunway Cybersecurity Club (https://ctftime.org/team/441392)  
-    **添加日历** : https://ctftime.org/event/3389.ics  
     

@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "Root the Night: OffSec Dubai Chapter CTF 2026",
-        "比赛时间": "2026-12-18 22:00:00 - 2026-12-19 00:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3523.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105",
-        "比赛标志": "https://ctftime.org/media/events/2352090.png",
-        "比赛权重": "0.00",
-        "赛事主办": "OffSec UAE Chapter (https://ctftime.org/team/457856)",
-        "比赛ID": "1784",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "Securinets CTF Finals 2026",
         "比赛时间": "2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3520.ics",
@@ -298,6 +286,18 @@
         "赛事主办": "sarrus (https://ctftime.org/team/393723)",
         "比赛ID": "527",
         "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "Root the Night: OffSec Dubai Chapter CTF 2026",
+        "比赛时间": "2026-12-18 22:00:00 - 2026-12-19 00:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3523.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105",
+        "比赛标志": "https://ctftime.org/media/events/2352090.png",
+        "比赛权重": "0.00",
+        "赛事主办": "OffSec UAE Chapter (https://ctftime.org/team/457856)",
+        "比赛ID": "1784",
+        "比赛状态": "past"
     },
     {
         "比赛名称": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
@@ -1485,18 +1485,6 @@
         "比赛权重": "24.83",
         "赛事主办": "K17 (https://ctftime.org/team/17058)",
         "比赛ID": "1385",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "SUNCTF 2026",
-        "比赛时间": "2026-09-06 08:00:00 - 2026-09-06 17:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3389.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://www.sunwaycybersecurityclub.org/sunctf",
-        "比赛标志": "https://ctftime.org/media/events/sunctfposter.jpg",
-        "比赛权重": "0.00",
-        "赛事主办": "Sunway Cybersecurity Club (https://ctftime.org/team/441392)",
-        "比赛ID": "1645",
         "比赛状态": "past"
     }
 ]

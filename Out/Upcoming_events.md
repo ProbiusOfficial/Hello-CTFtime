@@ -9,15 +9,6 @@ comments: true
 
 ## 国际赛事
 
-??? Quote "[Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)"  
-    [![](https://ctftime.org/media/events/2352090.png){ width="200" align=left }](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
-    **比赛名称** : [Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-12-18 22:00:00 - 2026-12-19 00:00:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : OffSec UAE Chapter (https://ctftime.org/team/457856)  
-    **添加日历** : https://ctftime.org/event/3523.ics  
-    
 ??? Quote "[Securinets CTF Finals 2026](https://ctf.securinets.tn/)"  
     [![](https://ctftime.org/media/events/logo_141.png){ width="200" align=left }](https://ctf.securinets.tn/)  
     **比赛名称** : [Securinets CTF Finals 2026](https://ctf.securinets.tn/)  
