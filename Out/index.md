@@ -46,6 +46,15 @@
                 **赛事主办** : GDG RVCE (https://ctftime.org/team/450860)  
                 **添加日历** : https://ctftime.org/event/3543.ics  
                 
+            ??? Quote "[Operacion Carbon 2026](https://operacioncarbon.elhackeretico.com/)"  
+                [![](https://ctftime.org/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg){ width="200" align=left }](https://operacioncarbon.elhackeretico.com/)  
+                **比赛名称** : [Operacion Carbon 2026](https://operacioncarbon.elhackeretico.com/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2026-12-25 16:00:00 - 2026-12-28 06:59:00 UTC+8  
+                **比赛权重** : 0  
+                **赛事主办** : elhackereticoAI (https://ctftime.org/team/456711)  
+                **添加日历** : https://ctftime.org/event/3540.ics  
+                
             ??? Quote "[idktheCTF 2026](http://ctf.idktheflag.sh/)"  
                 [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
                 **比赛名称** : [idktheCTF 2026](http://ctf.idktheflag.sh/)  
@@ -216,6 +225,24 @@
                 **比赛权重** : 44.75  
                 **赛事主办** : Undutmaning (https://ctftime.org/team/212504)  
                 **添加日历** : https://ctftime.org/event/3481.ics  
+                
+            ??? Quote "[OmniCTF 2027 Quals](https://omnictf.com/)"  
+                [![](https://ctftime.org/media/events/6c10fd33e70dae5e8d8692c88700657d.png){ width="200" align=left }](https://omnictf.com/)  
+                **比赛名称** : [OmniCTF 2027 Quals](https://omnictf.com/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2027-07-02 23:00:00 - 2027-07-04 23:00:00 UTC+8  
+                **比赛权重** : 23.96  
+                **赛事主办** : OmniCYBR (https://ctftime.org/team/383015)  
+                **添加日历** : https://ctftime.org/event/3534.ics  
+                
+            ??? Quote "[OmniCTF 2027 Finals](https://omnictf.com/)"  
+                [![](https://ctftime.org/media/events/6c10fd33e70dae5e8d8692c88700657d_1.png){ width="200" align=left }](https://omnictf.com/)  
+                **比赛名称** : [OmniCTF 2027 Finals](https://omnictf.com/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2027-08-21 14:00:00 - 2027-08-21 23:00:00 UTC+8  
+                **比赛权重** : 0.00  
+                **赛事主办** : OmniCYBR (https://ctftime.org/team/383015)  
+                **添加日历** : https://ctftime.org/event/3535.ics  
                 
     === "*正在进行*"
         === "国内赛事"
