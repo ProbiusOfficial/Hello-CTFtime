@@ -1,39 +1,39 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[Securinets CTF Finals 2026](https://ctf.securinets.tn/)"  
-            [![](https://ctftime.org/media/events/logo_141.png){ width="200" align=left }](https://ctf.securinets.tn/)  
-            **比赛名称** : [Securinets CTF Finals 2026](https://ctf.securinets.tn/)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8  
-            **比赛权重** : 0.00  
-            **赛事主办** : Securinets (https://ctftime.org/team/5084)  
-            **添加日历** : https://ctftime.org/event/3520.ics  
-            
-        ??? Quote "[Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)"  
-            [![](https://ctftime.org/media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png){ width="200" align=left }](https://www.cyber-ninja-ctf.fr/)  
-            **比赛名称** : [Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-12-19 17:00:00 - 2026-12-20 17:00:00 UTC+8  
-            **比赛权重** : 0  
-            **赛事主办** : OteriHack (https://ctftime.org/team/190074)  
-            **添加日历** : https://ctftime.org/event/3490.ics  
-            
-        ??? Quote "[BackdoorCTF 2026](https://backdoor.infoseciitr.in/)"  
-            [![](https://ctftime.org/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png){ width="200" align=left }](https://backdoor.infoseciitr.in/)  
-            **比赛名称** : [BackdoorCTF 2026](https://backdoor.infoseciitr.in/)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-12-19 20:00:00 - 2026-12-20 20:00:00 UTC+8  
-            **比赛权重** : 77.38  
-            **赛事主办** : InfoSecIITR (https://ctftime.org/team/16691)  
-            **添加日历** : https://ctftime.org/event/3472.ics  
-            
-        ??? Quote "[Sherlock'd CTF 2026 Qualifiers](https://sherlockdgdg.vercel.app/)"  
-            [![](https://ctftime.org/media/events/gdg-logo_21_1.png){ width="200" align=left }](https://sherlockdgdg.vercel.app/)  
-            **比赛名称** : [Sherlock'd CTF 2026 Qualifiers](https://sherlockdgdg.vercel.app/)  
+        ??? Quote "[Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)"  
+            [![](https://ctftime.org/media/events/gdg-logo_21_1.png){ width="200" align=left }](https://sherlockd.gdgrvce.club/)  
+            **比赛名称** : [Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)  
             **比赛形式** : Jeopardy  
             **比赛时间** : 2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8  
             **比赛权重** : 0.00  
             **赛事主办** : GDG RVCE (https://ctftime.org/team/450860)  
             **添加日历** : https://ctftime.org/event/3543.ics  
+            
+        ??? Quote "[Operacion Carbon 2026](https://operacioncarbon.elhackeretico.com/)"  
+            [![](https://ctftime.org/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg){ width="200" align=left }](https://operacioncarbon.elhackeretico.com/)  
+            **比赛名称** : [Operacion Carbon 2026](https://operacioncarbon.elhackeretico.com/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-25 16:00:00 - 2026-12-28 06:59:00 UTC+8  
+            **比赛权重** : 0  
+            **赛事主办** : elhackereticoAI (https://ctftime.org/team/456711)  
+            **添加日历** : https://ctftime.org/event/3540.ics  
+            
+        ??? Quote "[idktheCTF 2026](http://ctf.idktheflag.sh/)"  
+            [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
+            **比赛名称** : [idktheCTF 2026](http://ctf.idktheflag.sh/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8  
+            **比赛权重** : 0.00  
+            **赛事主办** : idktheflag (https://ctftime.org/team/419270)  
+            **添加日历** : https://ctftime.org/event/3429.ics  
+            
+        ??? Quote "[ASIS CTF Finals 2026](https://asisctf.com/)"  
+            [![](https://ctftime.org/media/events/asis_logo_2.png){ width="200" align=left }](https://asisctf.com/)  
+            **比赛名称** : [ASIS CTF Finals 2026](https://asisctf.com/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-27 22:00:00 - 2026-12-28 22:00:00 UTC+8  
+            **比赛权重** : 99.38  
+            **赛事主办** : ASIS (https://ctftime.org/team/4140)  
+            **添加日历** : https://ctftime.org/event/3062.ics  
             
