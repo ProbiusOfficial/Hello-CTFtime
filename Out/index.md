@@ -101,7 +101,7 @@
                 **添加日历** : https://ctftime.org/event/3492.ics  
                 
             ??? Quote "[BearcatCTF 2027](https://bearcatctf.io/)"  
-                [![](https://ctftime.org/media/events/bearcat27_logo_1.png){ width="200" align=left }](https://bearcatctf.io/)  
+                [![](https://ctftime.org/media/events/bearcat27_logo_2.png){ width="200" align=left }](https://bearcatctf.io/)  
                 **比赛名称** : [BearcatCTF 2027](https://bearcatctf.io/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2027-01-07 01:00:00 - 2027-01-08 01:00:00 UTC+8  
@@ -248,15 +248,7 @@
         === "国内赛事"
     
         === "国外赛事"
-            ??? Quote "[BSides Algiers 2026](https://bsides.shellmates.club/)"  
-                [![](https://ctftime.org/media/events/image_1.jpg){ width="200" align=left }](https://bsides.shellmates.club/)  
-                **比赛名称** : [BSides Algiers 2026](https://bsides.shellmates.club/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-12-18 03:00:00 - 2026-12-19 15:00:00 UTC+8  
-                **比赛权重** : 22.90  
-                **赛事主办** : sarrus (https://ctftime.org/team/393723)  
-                **添加日历** : https://ctftime.org/event/3475.ics  
-                
+    
     === "*已经结束*"
         === "国内赛事"
     
@@ -269,6 +261,15 @@
                 **比赛权重** : 0.00  
                 **赛事主办** : OffSec UAE Chapter (https://ctftime.org/team/457856)  
                 **添加日历** : https://ctftime.org/event/3523.ics  
+                
+            ??? Quote "[BSides Algiers 2026](https://bsides.shellmates.club/)"  
+                [![](https://ctftime.org/media/events/image_1.jpg){ width="200" align=left }](https://bsides.shellmates.club/)  
+                **比赛名称** : [BSides Algiers 2026](https://bsides.shellmates.club/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2026-12-18 03:00:00 - 2026-12-19 15:00:00 UTC+8  
+                **比赛权重** : 22.90  
+                **赛事主办** : sarrus (https://ctftime.org/team/393723)  
+                **添加日历** : https://ctftime.org/event/3475.ics  
                 
             ??? Quote "[SecurITy Challenge - VianuCTF 2026 Qualifiers](https://vianuhack.club/)"  
                 [![](https://ctftime.org/media/events/315871f5-7f2b-499a-9cef-228c39dc20d2.png){ width="200" align=left }](https://vianuhack.club/)  
@@ -1151,13 +1152,4 @@
                 **比赛权重** : 0.00  
                 **赛事主办** : 0xL4ugh (https://ctftime.org/team/132776)  
                 **添加日历** : https://ctftime.org/event/3360.ics  
-                
-            ??? Quote "[K17 CTF 2026](https://scoreboard.k17ctf.secso.cc/)"  
-                [![](https://ctftime.org/media/events/k17_logo_draft_square.png){ width="200" align=left }](https://scoreboard.k17ctf.secso.cc/)  
-                **比赛名称** : [K17 CTF 2026](https://scoreboard.k17ctf.secso.cc/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-09-11 18:00:00 - 2026-09-13 18:00:00 UTC+8  
-                **比赛权重** : 24.83  
-                **赛事主办** : K17 (https://ctftime.org/team/17058)  
-                **添加日历** : https://ctftime.org/event/3145.ics  
                 

@@ -100,7 +100,7 @@ comments: true
     **添加日历** : https://ctftime.org/event/3492.ics  
     
 ??? Quote "[BearcatCTF 2027](https://bearcatctf.io/)"  
-    [![](https://ctftime.org/media/events/bearcat27_logo_1.png){ width="200" align=left }](https://bearcatctf.io/)  
+    [![](https://ctftime.org/media/events/bearcat27_logo_2.png){ width="200" align=left }](https://bearcatctf.io/)  
     **比赛名称** : [BearcatCTF 2027](https://bearcatctf.io/)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2027-01-07 01:00:00 - 2027-01-08 01:00:00 UTC+8  
