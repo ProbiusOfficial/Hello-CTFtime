@@ -8,6 +8,15 @@ comments: true
 
 
 ## 国际赛事
+??? Quote "[Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)"  
+    [![](https://ctftime.org/media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png){ width="200" align=left }](https://www.cyber-ninja-ctf.fr/)  
+    **比赛名称** : [Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-19 17:00:00 - 2026-12-20 17:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : OteriHack (https://ctftime.org/team/190074)  
+    **添加日历** : https://ctftime.org/event/3490.ics  
+    
 ??? Quote "[Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)"  
     [![](https://ctftime.org/media/events/2352090.png){ width="200" align=left }](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
     **比赛名称** : [Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
@@ -898,13 +907,4 @@ comments: true
     **比赛权重** : 33.89  
     **赛事主办** : PwnSec (https://ctftime.org/team/28797)  
     **添加日历** : https://ctftime.org/event/3159.ics  
-    
-??? Quote "[CAT CTF 26](https://ctf.catreloaded.org/)"  
-    [![](https://ctftime.org/media/events/0e9402efa19b3a103472f4f94b47f442_1_1.png){ width="200" align=left }](https://ctf.catreloaded.org/)  
-    **比赛名称** : [CAT CTF 26](https://ctf.catreloaded.org/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-09-11 20:00:00 - 2026-09-12 20:00:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : 0xL4ugh (https://ctftime.org/team/132776)  
-    **添加日历** : https://ctftime.org/event/3360.ics  
     
