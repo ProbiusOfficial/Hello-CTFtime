@@ -9,15 +9,6 @@ comments: true
 
 ## 国际赛事
 
-??? Quote "[Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)"  
-    [![](https://ctftime.org/media/events/gdg-logo_21_1.png){ width="200" align=left }](https://sherlockd.gdgrvce.club/)  
-    **比赛名称** : [Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : GDG RVCE (https://ctftime.org/team/450860)  
-    **添加日历** : https://ctftime.org/event/3543.ics  
-    
 ??? Quote "[Operacion Carbon 2026](https://operacioncarbon.elhackeretico.com/)"  
     [![](https://ctftime.org/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg){ width="200" align=left }](https://operacioncarbon.elhackeretico.com/)  
     **比赛名称** : [Operacion Carbon 2026](https://operacioncarbon.elhackeretico.com/)  

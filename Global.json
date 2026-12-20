@@ -1,17 +1,5 @@
 [
     {
-        "比赛名称": "Sherlock'd CTF 2026 Qualifiers",
-        "比赛时间": "2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3543.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://sherlockd.gdgrvce.club/",
-        "比赛标志": "https://ctftime.org/media/events/gdg-logo_21_1.png",
-        "比赛权重": "0.00",
-        "赛事主办": "GDG RVCE (https://ctftime.org/team/450860)",
-        "比赛ID": "1791",
-        "比赛状态": "oncoming"
-    },
-    {
         "比赛名称": "Operacion Carbon 2026",
         "比赛时间": "2026-12-25 16:00:00 - 2026-12-28 06:59:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3540.ics",
@@ -393,6 +381,18 @@
         "比赛权重": "77.38",
         "赛事主办": "InfoSecIITR (https://ctftime.org/team/16691)",
         "比赛ID": "49",
+        "比赛状态": "nowrunning"
+    },
+    {
+        "比赛名称": "Sherlock'd CTF 2026 Qualifiers",
+        "比赛时间": "2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3543.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://sherlockd.gdgrvce.club/",
+        "比赛标志": "https://ctftime.org/media/events/gdg-logo_21_1.png",
+        "比赛权重": "0",
+        "赛事主办": "GDG RVCE (https://ctftime.org/team/450860)",
+        "比赛ID": "1791",
         "比赛状态": "nowrunning"
     },
     {
