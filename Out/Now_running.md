@@ -18,21 +18,3 @@ comments: true
     **赛事主办** : Securinets (https://ctftime.org/team/5084)  
     **添加日历** : https://ctftime.org/event/3520.ics  
     
-??? Quote "[BackdoorCTF 2026](https://backdoor.infoseciitr.in/)"  
-    [![](https://ctftime.org/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png){ width="200" align=left }](https://backdoor.infoseciitr.in/)  
-    **比赛名称** : [BackdoorCTF 2026](https://backdoor.infoseciitr.in/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-12-19 20:00:00 - 2026-12-20 20:00:00 UTC+8  
-    **比赛权重** : 77.38  
-    **赛事主办** : InfoSecIITR (https://ctftime.org/team/16691)  
-    **添加日历** : https://ctftime.org/event/3472.ics  
-    
-??? Quote "[Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)"  
-    [![](https://ctftime.org/media/events/gdg-logo_21_1.png){ width="200" align=left }](https://sherlockd.gdgrvce.club/)  
-    **比赛名称** : [Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8  
-    **比赛权重** : 0  
-    **赛事主办** : GDG RVCE (https://ctftime.org/team/450860)  
-    **添加日历** : https://ctftime.org/event/3543.ics  
-    

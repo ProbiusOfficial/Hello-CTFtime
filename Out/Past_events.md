@@ -8,6 +8,24 @@ comments: true
 
 
 ## 国际赛事
+??? Quote "[Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)"  
+    [![](https://ctftime.org/media/events/gdg-logo_21_1.png){ width="200" align=left }](https://sherlockd.gdgrvce.club/)  
+    **比赛名称** : [Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : GDG RVCE (https://ctftime.org/team/450860)  
+    **添加日历** : https://ctftime.org/event/3543.ics  
+    
+??? Quote "[BackdoorCTF 2026](https://backdoor.infoseciitr.in/)"  
+    [![](https://ctftime.org/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png){ width="200" align=left }](https://backdoor.infoseciitr.in/)  
+    **比赛名称** : [BackdoorCTF 2026](https://backdoor.infoseciitr.in/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-19 20:00:00 - 2026-12-20 20:00:00 UTC+8  
+    **比赛权重** : 77.38  
+    **赛事主办** : InfoSecIITR (https://ctftime.org/team/16691)  
+    **添加日历** : https://ctftime.org/event/3472.ics  
+    
 ??? Quote "[Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)"  
     [![](https://ctftime.org/media/events/66a76ec5022678cdd16d2d5a_Design_sans_titre_14.png){ width="200" align=left }](https://www.cyber-ninja-ctf.fr/)  
     **比赛名称** : [Cyber Ninja CTF 2026 - BLACKOUT](https://www.cyber-ninja-ctf.fr/)  
@@ -889,22 +907,4 @@ comments: true
     **比赛权重** : 25.00  
     **赛事主办** : CyberXoX (https://ctftime.org/team/374041)  
     **添加日历** : https://ctftime.org/event/3346.ics  
-    
-??? Quote "[VolgaCTF 2026 Final](https://volgactf.ru/en/volgactf-2026/final/)"  
-    [![](https://ctftime.org/media/events/volgactf_2026_logo.png){ width="200" align=left }](https://volgactf.ru/en/volgactf-2026/final/)  
-    **比赛名称** : [VolgaCTF 2026 Final](https://volgactf.ru/en/volgactf-2026/final/)  
-    **比赛形式** : Attack-Defense  
-    **比赛时间** : 2026-09-17 13:00:00 - 2026-09-17 23:00:00 UTC+8  
-    **比赛权重** : 25.00  
-    **赛事主办** : VolgaCTF.org (https://ctftime.org/team/27094)  
-    **添加日历** : https://ctftime.org/event/3265.ics  
-    
-??? Quote "[PwnSec CTF 2026](https://pwnsec.ctf.ae/)"  
-    [![](https://ctftime.org/media/events/pwnsec_square_gradient_512.png){ width="200" align=left }](https://pwnsec.ctf.ae/)  
-    **比赛名称** : [PwnSec CTF 2026](https://pwnsec.ctf.ae/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-09-12 22:00:00 - 2026-09-13 22:00:00 UTC+8  
-    **比赛权重** : 33.89  
-    **赛事主办** : PwnSec (https://ctftime.org/team/28797)  
-    **添加日历** : https://ctftime.org/event/3159.ics  
     

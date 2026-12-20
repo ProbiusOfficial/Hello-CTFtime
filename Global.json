@@ -360,18 +360,6 @@
         "比赛状态": "nowrunning"
     },
     {
-        "比赛名称": "BackdoorCTF 2026",
-        "比赛时间": "2026-12-19 20:00:00 - 2026-12-20 20:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3472.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://backdoor.infoseciitr.in/",
-        "比赛标志": "https://ctftime.org/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png",
-        "比赛权重": "77.38",
-        "赛事主办": "InfoSecIITR (https://ctftime.org/team/16691)",
-        "比赛ID": "49",
-        "比赛状态": "nowrunning"
-    },
-    {
         "比赛名称": "Sherlock'd CTF 2026 Qualifiers",
         "比赛时间": "2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8",
         "添加日历": "https://ctftime.org/event/3543.ics",
@@ -381,7 +369,19 @@
         "比赛权重": "0",
         "赛事主办": "GDG RVCE (https://ctftime.org/team/450860)",
         "比赛ID": "1791",
-        "比赛状态": "nowrunning"
+        "比赛状态": "past"
+    },
+    {
+        "比赛名称": "BackdoorCTF 2026",
+        "比赛时间": "2026-12-19 20:00:00 - 2026-12-20 20:00:00 UTC+8",
+        "添加日历": "https://ctftime.org/event/3472.ics",
+        "比赛形式": "Jeopardy",
+        "比赛链接": "https://backdoor.infoseciitr.in/",
+        "比赛标志": "https://ctftime.org/media/events/0b4a317ba84bb2bd6e871c5eec6fdb00_1_1.png",
+        "比赛权重": "77.38",
+        "赛事主办": "InfoSecIITR (https://ctftime.org/team/16691)",
+        "比赛ID": "49",
+        "比赛状态": "past"
     },
     {
         "比赛名称": "Cyber Ninja CTF 2026 - BLACKOUT",
@@ -1557,30 +1557,6 @@
         "比赛权重": "25.00",
         "赛事主办": "CyberXoX (https://ctftime.org/team/374041)",
         "比赛ID": "1633",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "VolgaCTF 2026 Final",
-        "比赛时间": "2026-09-17 13:00:00 - 2026-09-17 23:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3265.ics",
-        "比赛形式": "Attack-Defense",
-        "比赛链接": "https://volgactf.ru/en/volgactf-2026/final/",
-        "比赛标志": "https://ctftime.org/media/events/volgactf_2026_logo.png",
-        "比赛权重": "25.00",
-        "赛事主办": "VolgaCTF.org (https://ctftime.org/team/27094)",
-        "比赛ID": "53",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "PwnSec CTF 2026",
-        "比赛时间": "2026-09-12 22:00:00 - 2026-09-13 22:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3159.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://pwnsec.ctf.ae/",
-        "比赛标志": "https://ctftime.org/media/events/pwnsec_square_gradient_512.png",
-        "比赛权重": "33.89",
-        "赛事主办": "PwnSec (https://ctftime.org/team/28797)",
-        "比赛ID": "1150",
         "比赛状态": "past"
     }
 ]
