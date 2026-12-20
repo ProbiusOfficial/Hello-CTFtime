@@ -27,9 +27,9 @@ comments: true
     **赛事主办** : idktheflag (https://ctftime.org/team/419270)  
     **添加日历** : https://ctftime.org/event/3429.ics  
     
-??? Quote "[BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)"  
-    [![](https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png){ width="200" align=left }](https://bypassctf.isdf.tech/)  
-    **比赛名称** : [BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)  
+??? Quote "[BYPASS CTF 2026–27 Qualifiers](https://unstop.com/o/Yj1aRyi)"  
+    [![](https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png){ width="200" align=left }](https://unstop.com/o/Yj1aRyi)  
+    **比赛名称** : [BYPASS CTF 2026–27 Qualifiers](https://unstop.com/o/Yj1aRyi)  
     **比赛形式** : Jeopardy  
     **比赛时间** : 2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8  
     **比赛权重** : 0.00  

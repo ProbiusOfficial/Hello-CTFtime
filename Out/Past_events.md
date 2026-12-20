@@ -35,6 +35,15 @@ comments: true
     **赛事主办** : OteriHack (https://ctftime.org/team/190074)  
     **添加日历** : https://ctftime.org/event/3490.ics  
     
+??? Quote "[Securinets CTF Finals 2026](https://ctf.securinets.tn/)"  
+    [![](https://ctftime.org/media/events/logo_141.png){ width="200" align=left }](https://ctf.securinets.tn/)  
+    **比赛名称** : [Securinets CTF Finals 2026](https://ctf.securinets.tn/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-19 16:00:00 - 2026-12-21 03:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : Securinets (https://ctftime.org/team/5084)  
+    **添加日历** : https://ctftime.org/event/3520.ics  
+    
 ??? Quote "[Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)"  
     [![](https://ctftime.org/media/events/2352090.png){ width="200" align=left }](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
     **比赛名称** : [Root the Night: OffSec Dubai Chapter CTF 2026](https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105)  
@@ -898,13 +907,4 @@ comments: true
     **比赛权重** : 69.75  
     **赛事主办** : CCSIR.org (https://ctftime.org/team/9831)  
     **添加日历** : https://ctftime.org/event/3392.ics  
-    
-??? Quote "[NullOrigin CTF Qualifiers](https://nullorigin.cyberhx.com/)"  
-    [![](https://ctftime.org/media/events/722217335_18086037686297664_317017320748858629_n.jpg){ width="200" align=left }](https://nullorigin.cyberhx.com/)  
-    **比赛名称** : [NullOrigin CTF Qualifiers](https://nullorigin.cyberhx.com/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-09-18 12:30:00 - 2026-09-19 00:30:00 UTC+8  
-    **比赛权重** : 25.00  
-    **赛事主办** : CyberXoX (https://ctftime.org/team/374041)  
-    **添加日历** : https://ctftime.org/event/3346.ics  
     
