@@ -37,15 +37,6 @@
                 **赛事主办** : ISDF AIT (https://ctftime.org/team/418683)  
                 **添加日历** : https://ctftime.org/event/3548.ics  
                 
-            ??? Quote "[ASIS CTF Finals 2026](https://asisctf.com/)"  
-                [![](https://ctftime.org/media/events/asis_logo_2.png){ width="200" align=left }](https://asisctf.com/)  
-                **比赛名称** : [ASIS CTF Finals 2026](https://asisctf.com/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-12-27 22:00:00 - 2026-12-28 22:00:00 UTC+8  
-                **比赛权重** : 99.38  
-                **赛事主办** : ASIS (https://ctftime.org/team/4140)  
-                **添加日历** : https://ctftime.org/event/3062.ics  
-                
             ??? Quote "[pothloe CTF 2026](https://pothloe.cc/)"  
                 [![](){ width="200" align=left }](https://pothloe.cc/)  
                 **比赛名称** : [pothloe CTF 2026](https://pothloe.cc/)  
