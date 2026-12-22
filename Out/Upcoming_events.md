@@ -180,6 +180,15 @@ comments: true
     **赛事主办** : BITSkrieg (https://ctftime.org/team/22310)  
     **添加日历** : https://ctftime.org/event/3533.ics  
     
+??? Quote "[B3alth Cyber Warfare 2027](https://warfare.b3alth.space/)"  
+    [![](https://ctftime.org/media/events/cw_badge.png){ width="200" align=left }](https://warfare.b3alth.space/)  
+    **比赛名称** : [B3alth Cyber Warfare 2027](https://warfare.b3alth.space/)  
+    **比赛形式** : Attack-Defense  
+    **比赛时间** : 2027-02-06 03:00:00 - 2027-02-06 15:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : B3alth S3ciety (https://ctftime.org/team/433543)  
+    **添加日历** : https://ctftime.org/event/3560.ics  
+    
 ??? Quote "[LA CTF 2027](https://lac.tf/)"  
     [![](){ width="200" align=left }](https://lac.tf/)  
     **比赛名称** : [LA CTF 2027](https://lac.tf/)  
@@ -197,6 +206,15 @@ comments: true
     **比赛权重** : 0.00  
     **赛事主办** : Galette Cidre CTF (https://ctftime.org/team/246488)  
     **添加日历** : https://ctftime.org/event/3550.ics  
+    
+??? Quote "[FluffyOtterCTF](http://fluffyotterc.tf/)"  
+    [![](https://ctftime.org/media/events/foctf_logo.jpeg){ width="200" align=left }](http://fluffyotterc.tf/)  
+    **比赛名称** : [FluffyOtterCTF](http://fluffyotterc.tf/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-02-26 12:00:00 - 2027-03-01 00:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : fluffyotters (https://ctftime.org/team/417602)  
+    **添加日历** : https://ctftime.org/event/3561.ics  
     
 ??? Quote "[NullOrigin CTF Qualifier 2027: Space Edition](https://cyberhx.com/events/beyond-the-earth)"  
     [![](https://ctftime.org/media/events/Screenshot_From_2026-12-04_00-10-21.png){ width="200" align=left }](https://cyberhx.com/events/beyond-the-earth)  
