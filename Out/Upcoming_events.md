@@ -72,15 +72,6 @@ comments: true
     **赛事主办** : GaianSpace (https://ctftime.org/team/373034)  
     **添加日历** : https://ctftime.org/event/3492.ics  
     
-??? Quote "[BearcatCTF 2027](https://bearcatctf.io/)"  
-    [![](https://ctftime.org/media/events/bearcat27_logo_2.png){ width="200" align=left }](https://bearcatctf.io/)  
-    **比赛名称** : [BearcatCTF 2027](https://bearcatctf.io/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2027-01-07 01:00:00 - 2027-01-08 01:00:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : Cyber@UC (https://ctftime.org/team/87727)  
-    **添加日历** : https://ctftime.org/event/3542.ics  
-    
 ??? Quote "[UofTCTF 2027](https://ctf.uoftctf.org/)"  
     [![](https://ctftime.org/media/events/7b576d2f44aeac3b063383d70b37d407.jpg){ width="200" align=left }](https://ctf.uoftctf.org/)  
     **比赛名称** : [UofTCTF 2027](https://ctf.uoftctf.org/)  
