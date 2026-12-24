@@ -19,9 +19,9 @@
             **赛事主办** : RE:UN10N (https://ctftime.org/team/307413)  
             **添加日历** : https://ctftime.org/event/3554.ics  
             
-        ??? Quote "[idktheCTF 2026](http://ctf.idktheflag.sh/)"  
+        ??? Quote "[idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)"  
             [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
-            **比赛名称** : [idktheCTF 2026](http://ctf.idktheflag.sh/)  
+            **比赛名称** : [idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)  
             **比赛形式** : Jeopardy  
             **比赛时间** : 2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8  
             **比赛权重** : 0.00  
