@@ -18,6 +18,15 @@ comments: true
     **赛事主办** : elhackereticoAI (https://ctftime.org/team/456711)  
     **添加日历** : https://ctftime.org/event/3540.ics  
     
+??? Quote "[RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)"  
+    [![](https://ctftime.org/media/events/2026.jpeg){ width="200" align=left }](https://reun10n.2026.ctf.onl/)  
+    **比赛名称** : [RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)  
+    **比赛形式** : Hack quest  
+    **比赛时间** : 2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : RE:UN10N (https://ctftime.org/team/307413)  
+    **添加日历** : https://ctftime.org/event/3554.ics  
+    
 ??? Quote "[idktheCTF 2026](http://ctf.idktheflag.sh/)"  
     [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
     **比赛名称** : [idktheCTF 2026](http://ctf.idktheflag.sh/)  
@@ -62,6 +71,15 @@ comments: true
     **比赛权重** : 0.00  
     **赛事主办** : OxV01D (https://ctftime.org/team/427687)  
     **添加日历** : https://ctftime.org/event/3511.ics  
+    
+??? Quote "[RedRoom](https://red-room-website.vercel.app/)"  
+    [![](https://ctftime.org/media/events/redroom-logo-dark.jpg){ width="200" align=left }](https://red-room-website.vercel.app/)  
+    **比赛名称** : [RedRoom](https://red-room-website.vercel.app/)  
+    **比赛形式** : Attack-Defense  
+    **比赛时间** : 2026-12-30 21:00:00 - 2026-12-31 21:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : Securinets_ISITCom (https://ctftime.org/team/459275)  
+    **添加日历** : https://ctftime.org/event/3564.ics  
     
 ??? Quote "[GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)"  
     [![](https://ctftime.org/media/events/gaianspace-avatar-1024.png){ width="200" align=left }](https://gaian.space/ctf)  
@@ -116,6 +134,15 @@ comments: true
     **比赛权重** : 0.00  
     **赛事主办** : PolyBreach (https://ctftime.org/team/459187)  
     **添加日历** : https://ctftime.org/event/3546.ics  
+    
+??? Quote "[KnightCTF 2027](https://2027.knightctf.com/)"  
+    [![](https://ctftime.org/media/events/knightctf-logo_1.png){ width="200" align=left }](https://2027.knightctf.com/)  
+    **比赛名称** : [KnightCTF 2027](https://2027.knightctf.com/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-01-20 23:00:00 - 2027-01-21 23:00:00 UTC+8  
+    **比赛权重** : 27.68  
+    **赛事主办** : Knight Squad (https://ctftime.org/team/141739)  
+    **添加日历** : https://ctftime.org/event/3562.ics  
     
 ??? Quote "[2027 Embedded Capture the Flag](https://ectf.mitre.org/)"  
     [![](){ width="200" align=left }](https://ectf.mitre.org/)  
