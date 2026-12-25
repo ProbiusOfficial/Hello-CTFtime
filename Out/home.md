@@ -1,15 +1,6 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)"  
-            [![](https://ctftime.org/media/events/2026.jpeg){ width="200" align=left }](https://reun10n.2026.ctf.onl/)  
-            **比赛名称** : [RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)  
-            **比赛形式** : Hack quest  
-            **比赛时间** : 2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8  
-            **比赛权重** : 0  
-            **赛事主办** : RE:UN10N (https://ctftime.org/team/307413)  
-            **添加日历** : https://ctftime.org/event/3554.ics  
-            
         ??? Quote "[idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)"  
             [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
             **比赛名称** : [idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)  
@@ -36,4 +27,13 @@
             **比赛权重** : 0.00  
             **赛事主办** : pothloe cft (https://ctftime.org/team/454659)  
             **添加日历** : https://ctftime.org/event/3516.ics  
+            
+        ??? Quote "[AutoReply CTF 2026](https://autoreplypro.xyz/)"  
+            [![](https://ctftime.org/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg){ width="200" align=left }](https://autoreplypro.xyz/)  
+            **比赛名称** : [AutoReply CTF 2026](https://autoreplypro.xyz/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-28 17:00:00 - 2026-12-29 17:00:00 UTC+8  
+            **比赛权重** : 0  
+            **赛事主办** : Auto Reply (https://ctftime.org/team/458537)  
+            **添加日历** : https://ctftime.org/event/3547.ics  
             

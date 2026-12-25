@@ -9,15 +9,6 @@ comments: true
 
 ## 国际赛事
 
-??? Quote "[RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)"  
-    [![](https://ctftime.org/media/events/2026.jpeg){ width="200" align=left }](https://reun10n.2026.ctf.onl/)  
-    **比赛名称** : [RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)  
-    **比赛形式** : Hack quest  
-    **比赛时间** : 2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8  
-    **比赛权重** : 0  
-    **赛事主办** : RE:UN10N (https://ctftime.org/team/307413)  
-    **添加日历** : https://ctftime.org/event/3554.ics  
-    
 ??? Quote "[idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)"  
     [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
     **比赛名称** : [idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)  
@@ -144,6 +135,15 @@ comments: true
     **赛事主办** : ectfmitre (https://ctftime.org/team/87292)  
     **添加日历** : https://ctftime.org/event/3527.ics  
     
+??? Quote "[LNMHACKS CTF 2027](https://lnmhacks.live/)"  
+    [![](https://ctftime.org/media/events/logo_140.png){ width="200" align=left }](https://lnmhacks.live/)  
+    **比赛名称** : [LNMHACKS CTF 2027](https://lnmhacks.live/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-01-22 08:00:00 - 2027-01-24 08:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : u3fi (https://ctftime.org/team/217084)  
+    **添加日历** : https://ctftime.org/event/3496.ics  
+    
 ??? Quote "[QUESTCON CTF 2027](https://questcon.ctf7.com/)"  
     [![](https://ctftime.org/media/events/Neon_Cyberpunk_QuestCon_Logo.png){ width="200" align=left }](https://questcon.ctf7.com/)  
     **比赛名称** : [QUESTCON CTF 2027](https://questcon.ctf7.com/)  
@@ -269,6 +269,15 @@ comments: true
     **比赛权重** : 44.75  
     **赛事主办** : Undutmaning (https://ctftime.org/team/212504)  
     **添加日历** : https://ctftime.org/event/3481.ics  
+    
+??? Quote "[VolgaCTF 2027 Qualifier](https://volgactf.ru/en/volgactf-2027/qualifier/)"  
+    [![](https://ctftime.org/media/events/volgactf_2026_logo_1.png){ width="200" align=left }](https://volgactf.ru/en/volgactf-2027/qualifier/)  
+    **比赛名称** : [VolgaCTF 2027 Qualifier](https://volgactf.ru/en/volgactf-2027/qualifier/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2027-03-27 21:00:00 - 2027-03-28 21:00:00 UTC+8  
+    **比赛权重** : 0.00  
+    **赛事主办** : VolgaCTF.org (https://ctftime.org/team/27094)  
+    **添加日历** : https://ctftime.org/event/3565.ics  
     
 ??? Quote "[OmniCTF 2027 Quals](https://omnictf.com/)"  
     [![](https://ctftime.org/media/events/6c10fd33e70dae5e8d8692c88700657d.png){ width="200" align=left }](https://omnictf.com/)  
