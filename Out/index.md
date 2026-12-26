@@ -10,15 +10,6 @@
         === "国内赛事"
     
         === "国外赛事"
-            ??? Quote "[BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)"  
-                [![](https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png){ width="200" align=left }](https://bypassctf.isdf.tech/)  
-                **比赛名称** : [BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8  
-                **比赛权重** : 0.00  
-                **赛事主办** : ISDF AIT (https://ctftime.org/team/418683)  
-                **添加日历** : https://ctftime.org/event/3548.ics  
-                
             ??? Quote "[pothloe CTF 2026](https://pothloe.cc/)"  
                 [![](){ width="200" align=left }](https://pothloe.cc/)  
                 **比赛名称** : [pothloe CTF 2026](https://pothloe.cc/)  
@@ -328,6 +319,15 @@
                 **比赛权重** : 0  
                 **赛事主办** : idktheflag (https://ctftime.org/team/419270)  
                 **添加日历** : https://ctftime.org/event/3429.ics  
+                
+            ??? Quote "[BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)"  
+                [![](https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png){ width="200" align=left }](https://bypassctf.isdf.tech/)  
+                **比赛名称** : [BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8  
+                **比赛权重** : 0  
+                **赛事主办** : ISDF AIT (https://ctftime.org/team/418683)  
+                **添加日历** : https://ctftime.org/event/3548.ics  
                 
     === "*已经结束*"
         === "国内赛事"
