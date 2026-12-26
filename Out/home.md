@@ -1,15 +1,6 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)"  
-            [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
-            **比赛名称** : [idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)  
-            **比赛形式** : Jeopardy  
-            **比赛时间** : 2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8  
-            **比赛权重** : 0.00  
-            **赛事主办** : idktheflag (https://ctftime.org/team/419270)  
-            **添加日历** : https://ctftime.org/event/3429.ics  
-            
         ??? Quote "[BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)"  
             [![](https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png){ width="200" align=left }](https://bypassctf.isdf.tech/)  
             **比赛名称** : [BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)  
@@ -36,4 +27,13 @@
             **比赛权重** : 0  
             **赛事主办** : Auto Reply (https://ctftime.org/team/458537)  
             **添加日历** : https://ctftime.org/event/3547.ics  
+            
+        ??? Quote "[THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://voidteamjo.com/)"  
+            [![](https://ctftime.org/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png){ width="200" align=left }](https://voidteamjo.com/)  
+            **比赛名称** : [THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://voidteamjo.com/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8  
+            **比赛权重** : 0.00  
+            **赛事主办** : OxV01D (https://ctftime.org/team/427687)  
+            **添加日历** : https://ctftime.org/event/3511.ics  
             
