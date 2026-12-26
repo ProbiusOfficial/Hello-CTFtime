@@ -302,15 +302,6 @@
                 **赛事主办** : elhackereticoAI (https://ctftime.org/team/456711)  
                 **添加日历** : https://ctftime.org/event/3540.ics  
                 
-            ??? Quote "[RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)"  
-                [![](https://ctftime.org/media/events/2026.jpeg){ width="200" align=left }](https://reun10n.2026.ctf.onl/)  
-                **比赛名称** : [RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)  
-                **比赛形式** : Hack quest  
-                **比赛时间** : 2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8  
-                **比赛权重** : 0  
-                **赛事主办** : RE:UN10N (https://ctftime.org/team/307413)  
-                **添加日历** : https://ctftime.org/event/3554.ics  
-                
             ??? Quote "[idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)"  
                 [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
                 **比赛名称** : [idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)  
@@ -333,6 +324,15 @@
         === "国内赛事"
     
         === "国外赛事"
+            ??? Quote "[RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)"  
+                [![](https://ctftime.org/media/events/2026.jpeg){ width="200" align=left }](https://reun10n.2026.ctf.onl/)  
+                **比赛名称** : [RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)  
+                **比赛形式** : Hack quest  
+                **比赛时间** : 2026-12-25 21:00:00 - 2026-12-26 21:00:00 UTC+8  
+                **比赛权重** : 0  
+                **赛事主办** : RE:UN10N (https://ctftime.org/team/307413)  
+                **添加日历** : https://ctftime.org/event/3554.ics  
+                
             ??? Quote "[Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)"  
                 [![](https://ctftime.org/media/events/gdg-logo_21_1.png){ width="200" align=left }](https://sherlockd.gdgrvce.club/)  
                 **比赛名称** : [Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)  
@@ -1223,13 +1223,4 @@
                 **比赛权重** : 10.93  
                 **赛事主办** : NYUSEC (https://ctftime.org/team/439)  
                 **添加日历** : https://ctftime.org/event/3355.ics  
-                
-            ??? Quote "[DefCamp Capture the Flag (D-CTF) 2026 Quals](https://dctf26-quals.cyber-edu.co/)"  
-                [![](https://ctftime.org/media/events/2c31f15c30b130055d9133f2390adf6c.jpg){ width="200" align=left }](https://dctf26-quals.cyber-edu.co/)  
-                **比赛名称** : [DefCamp Capture the Flag (D-CTF) 2026 Quals](https://dctf26-quals.cyber-edu.co/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-09-18 18:00:00 - 2026-09-20 18:00:00 UTC+8  
-                **比赛权重** : 69.75  
-                **赛事主办** : CCSIR.org (https://ctftime.org/team/9831)  
-                **添加日历** : https://ctftime.org/event/3392.ics  
                 
