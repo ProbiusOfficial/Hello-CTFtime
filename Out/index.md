@@ -311,6 +311,10 @@
                 **赛事主办** : idktheflag (https://ctftime.org/team/419270)  
                 **添加日历** : https://ctftime.org/event/3429.ics  
                 
+    === "*已经结束*"
+        === "国内赛事"
+    
+        === "国外赛事"
             ??? Quote "[BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)"  
                 [![](https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png){ width="200" align=left }](https://bypassctf.isdf.tech/)  
                 **比赛名称** : [BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)  
@@ -320,10 +324,6 @@
                 **赛事主办** : ISDF AIT (https://ctftime.org/team/418683)  
                 **添加日历** : https://ctftime.org/event/3548.ics  
                 
-    === "*已经结束*"
-        === "国内赛事"
-    
-        === "国外赛事"
             ??? Quote "[RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)"  
                 [![](https://ctftime.org/media/events/2026.jpeg){ width="200" align=left }](https://reun10n.2026.ctf.onl/)  
                 **比赛名称** : [RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)  
@@ -338,7 +338,7 @@
                 **比赛名称** : [Sherlock'd CTF 2026 Qualifiers](https://sherlockd.gdgrvce.club/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-12-20 12:30:00 - 2026-12-21 00:30:00 UTC+8  
-                **比赛权重** : 0  
+                **比赛权重** : 24.95  
                 **赛事主办** : GDG RVCE (https://ctftime.org/team/450860)  
                 **添加日历** : https://ctftime.org/event/3543.ics  
                 
@@ -1214,13 +1214,4 @@
                 **比赛权重** : 0.00  
                 **赛事主办** : haruulzangi-organizers (https://ctftime.org/team/266812)  
                 **添加日历** : https://ctftime.org/event/3431.ics  
-                
-            ??? Quote "[CSAW CTF Qualification Round 2026](https://ctf.csaw.io/)"  
-                [![](https://ctftime.org/media/events/csawlogo_1.png){ width="200" align=left }](https://ctf.csaw.io/)  
-                **比赛名称** : [CSAW CTF Qualification Round 2026](https://ctf.csaw.io/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-09-19 00:00:00 - 2026-09-21 00:00:00 UTC+8  
-                **比赛权重** : 10.93  
-                **赛事主办** : NYUSEC (https://ctftime.org/team/439)  
-                **添加日历** : https://ctftime.org/event/3355.ics  
                 

@@ -405,7 +405,7 @@
         "比赛权重": "0",
         "赛事主办": "ISDF AIT (https://ctftime.org/team/418683)",
         "比赛ID": "1471",
-        "比赛状态": "nowrunning"
+        "比赛状态": "past"
     },
     {
         "比赛名称": "RE:UN10N CTF - Expedition Version",
@@ -426,7 +426,7 @@
         "比赛形式": "Jeopardy",
         "比赛链接": "https://sherlockd.gdgrvce.club/",
         "比赛标志": "https://ctftime.org/media/events/gdg-logo_21_1.png",
-        "比赛权重": "0",
+        "比赛权重": "24.95",
         "赛事主办": "GDG RVCE (https://ctftime.org/team/450860)",
         "比赛ID": "1791",
         "比赛状态": "past"
@@ -1593,18 +1593,6 @@
         "比赛权重": "0.00",
         "赛事主办": "haruulzangi-organizers (https://ctftime.org/team/266812)",
         "比赛ID": "985",
-        "比赛状态": "past"
-    },
-    {
-        "比赛名称": "CSAW CTF Qualification Round 2026",
-        "比赛时间": "2026-09-19 00:00:00 - 2026-09-21 00:00:00 UTC+8",
-        "添加日历": "https://ctftime.org/event/3355.ics",
-        "比赛形式": "Jeopardy",
-        "比赛链接": "https://ctf.csaw.io/",
-        "比赛标志": "https://ctftime.org/media/events/csawlogo_1.png",
-        "比赛权重": "10.93",
-        "赛事主办": "NYUSEC (https://ctftime.org/team/439)",
-        "比赛ID": "18",
         "比赛状态": "past"
     }
 ]
