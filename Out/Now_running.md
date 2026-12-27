@@ -9,15 +9,6 @@ comments: true
 
 ## 国际赛事
 
-??? Quote "[Operacion Carbon 2026](https://operacioncarbon.elhackeretico.com/)"  
-    [![](https://ctftime.org/media/events/Gemini_Generated_Image_1edjy41edjy41edj_1.jpeg){ width="200" align=left }](https://operacioncarbon.elhackeretico.com/)  
-    **比赛名称** : [Operacion Carbon 2026](https://operacioncarbon.elhackeretico.com/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-12-25 16:00:00 - 2026-12-28 06:59:00 UTC+8  
-    **比赛权重** : 0  
-    **赛事主办** : elhackereticoAI (https://ctftime.org/team/456711)  
-    **添加日历** : https://ctftime.org/event/3540.ics  
-    
 ??? Quote "[idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)"  
     [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
     **比赛名称** : [idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)  
@@ -26,4 +17,13 @@ comments: true
     **比赛权重** : 0  
     **赛事主办** : idktheflag (https://ctftime.org/team/419270)  
     **添加日历** : https://ctftime.org/event/3429.ics  
+    
+??? Quote "[pothloe CTF 2026](https://pothloe.cc/)"  
+    [![](){ width="200" align=left }](https://pothloe.cc/)  
+    **比赛名称** : [pothloe CTF 2026](https://pothloe.cc/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : pothloe cft (https://ctftime.org/team/454659)  
+    **添加日历** : https://ctftime.org/event/3516.ics  
     

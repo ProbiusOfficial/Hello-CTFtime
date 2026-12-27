@@ -9,15 +9,6 @@ comments: true
 
 ## 国际赛事
 
-??? Quote "[pothloe CTF 2026](https://pothloe.cc/)"  
-    [![](){ width="200" align=left }](https://pothloe.cc/)  
-    **比赛名称** : [pothloe CTF 2026](https://pothloe.cc/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : pothloe cft (https://ctftime.org/team/454659)  
-    **添加日历** : https://ctftime.org/event/3516.ics  
-    
 ??? Quote "[AutoReply CTF 2026](https://autoreplypro.xyz/)"  
     [![](https://ctftime.org/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg){ width="200" align=left }](https://autoreplypro.xyz/)  
     **比赛名称** : [AutoReply CTF 2026](https://autoreplypro.xyz/)  
