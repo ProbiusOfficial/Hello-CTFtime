@@ -17,6 +17,15 @@ comments: true
     **赛事主办** : ISDF AIT (https://ctftime.org/team/418683)  
     **添加日历** : https://ctftime.org/event/3548.ics  
     
+??? Quote "[idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)"  
+    [![](https://ctftime.org/media/events/f80d057ee038a0fa050cfbe48060411f_1.png){ width="200" align=left }](http://ctf.idktheflag.sh/)  
+    **比赛名称** : [idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : idktheflag (https://ctftime.org/team/419270)  
+    **添加日历** : https://ctftime.org/event/3429.ics  
+    
 ??? Quote "[RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)"  
     [![](https://ctftime.org/media/events/2026.jpeg){ width="200" align=left }](https://reun10n.2026.ctf.onl/)  
     **比赛名称** : [RE:UN10N CTF - Expedition Version](https://reun10n.2026.ctf.onl/)  
@@ -898,13 +907,4 @@ comments: true
     **比赛权重** : 23.42  
     **赛事主办** : WatchList CTF (https://ctftime.org/team/436923)  
     **添加日历** : https://ctftime.org/event/3326.ics  
-    
-??? Quote "[Cyber League 2026 - Major](https://cyberleague.co/)"  
-    [![](){ width="200" align=left }](https://cyberleague.co/)  
-    **比赛名称** : [Cyber League 2026 - Major](https://cyberleague.co/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-09-19 10:00:00 - 2026-09-20 10:00:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : DIV0-N0H4TS (https://ctftime.org/team/354275)  
-    **添加日历** : https://ctftime.org/event/3412.ics  
     
