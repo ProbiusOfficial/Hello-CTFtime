@@ -17,6 +17,15 @@ comments: true
     **赛事主办** : Auto Reply (https://ctftime.org/team/458537)  
     **添加日历** : https://ctftime.org/event/3547.ics  
     
+??? Quote "[pothloe CTF 2026](https://pothloe.cc/)"  
+    [![](){ width="200" align=left }](https://pothloe.cc/)  
+    **比赛名称** : [pothloe CTF 2026](https://pothloe.cc/)  
+    **比赛形式** : Jeopardy  
+    **比赛时间** : 2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8  
+    **比赛权重** : 0  
+    **赛事主办** : pothloe cft (https://ctftime.org/team/454659)  
+    **添加日历** : https://ctftime.org/event/3516.ics  
+    
 ??? Quote "[BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)"  
     [![](https://ctftime.org/media/events/uploadedManual-6b1839b434816_2.png){ width="200" align=left }](https://bypassctf.isdf.tech/)  
     **比赛名称** : [BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)  
@@ -898,13 +907,4 @@ comments: true
     **比赛权重** : 0.00  
     **赛事主办** : OmniCYBR (https://ctftime.org/team/383015)  
     **添加日历** : https://ctftime.org/event/3401.ics  
-    
-??? Quote "[z0d1ak CTF Finals](https://ctf.z0d1ak.org/)"  
-    [![](https://ctftime.org/media/events/Zodiak_CTF_Logo_1.png){ width="200" align=left }](https://ctf.z0d1ak.org/)  
-    **比赛名称** : [z0d1ak CTF Finals](https://ctf.z0d1ak.org/)  
-    **比赛形式** : Jeopardy  
-    **比赛时间** : 2026-09-19 11:30:00 - 2026-09-19 20:30:00 UTC+8  
-    **比赛权重** : 0.00  
-    **赛事主办** : z0d1ak (https://ctftime.org/team/373452)  
-    **添加日历** : https://ctftime.org/event/3428.ics  
     
