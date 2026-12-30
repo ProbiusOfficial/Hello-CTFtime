@@ -1,15 +1,6 @@
     === "国内比赛"
     
     === "国外比赛"
-        ??? Quote "[RedRoom](https://red-room-website.vercel.app/)"  
-            [![](https://ctftime.org/media/events/redroom-logo-dark.jpg){ width="200" align=left }](https://red-room-website.vercel.app/)  
-            **比赛名称** : [RedRoom](https://red-room-website.vercel.app/)  
-            **比赛形式** : Attack-Defense  
-            **比赛时间** : 2026-12-30 21:00:00 - 2026-12-31 21:00:00 UTC+8  
-            **比赛权重** : 0  
-            **赛事主办** : Securinets_ISITCom (https://ctftime.org/team/459275)  
-            **添加日历** : https://ctftime.org/event/3564.ics  
-            
         ??? Quote "[GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)"  
             [![](https://ctftime.org/media/events/gaianspace-avatar-1024.png){ width="200" align=left }](https://gaian.space/ctf)  
             **比赛名称** : [GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)  
@@ -36,4 +27,13 @@
             **比赛权重** : 29.68  
             **赛事主办** : Beavers0 (https://ctftime.org/team/269281)  
             **添加日历** : https://ctftime.org/event/3549.ics  
+            
+        ??? Quote "[JordanSec CTF 2027](https://ctf.jordansec.org/)"  
+            [![](https://ctftime.org/media/events/ee508b4ffc1461ffdd47b5506b942aac.jpg){ width="200" align=left }](https://ctf.jordansec.org/)  
+            **比赛名称** : [JordanSec CTF 2027](https://ctf.jordansec.org/)  
+            **比赛形式** : Jeopardy  
+            **比赛时间** : 2027-01-15 20:00:00 - 2027-01-16 20:00:00 UTC+8  
+            **比赛权重** : 0.00  
+            **赛事主办** : JordanSec (https://ctftime.org/team/260705)  
+            **添加日历** : https://ctftime.org/event/3514.ics  
             

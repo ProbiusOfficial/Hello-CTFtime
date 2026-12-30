@@ -9,15 +9,6 @@ comments: true
 
 ## 国际赛事
 
-??? Quote "[RedRoom](https://red-room-website.vercel.app/)"  
-    [![](https://ctftime.org/media/events/redroom-logo-dark.jpg){ width="200" align=left }](https://red-room-website.vercel.app/)  
-    **比赛名称** : [RedRoom](https://red-room-website.vercel.app/)  
-    **比赛形式** : Attack-Defense  
-    **比赛时间** : 2026-12-30 21:00:00 - 2026-12-31 21:00:00 UTC+8  
-    **比赛权重** : 0  
-    **赛事主办** : Securinets_ISITCom (https://ctftime.org/team/459275)  
-    **添加日历** : https://ctftime.org/event/3564.ics  
-    
 ??? Quote "[GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)"  
     [![](https://ctftime.org/media/events/gaianspace-avatar-1024.png){ width="200" align=left }](https://gaian.space/ctf)  
     **比赛名称** : [GaianSpace Perihelion CTF 2027](https://gaian.space/ctf)  
