@@ -257,15 +257,11 @@
         === "国内赛事"
     
         === "国外赛事"
-            ??? Quote "[THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://voidteamjo.com/)"  
-                [![](https://ctftime.org/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png){ width="200" align=left }](https://voidteamjo.com/)  
-                **比赛名称** : [THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://voidteamjo.com/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8  
-                **比赛权重** : 0  
-                **赛事主办** : OxV01D (https://ctftime.org/team/427687)  
-                **添加日历** : https://ctftime.org/event/3511.ics  
-                
+    
+    === "*已经结束*"
+        === "国内赛事"
+    
+        === "国外赛事"
             ??? Quote "[RedRoom](https://red-room-website.vercel.app/)"  
                 [![](https://ctftime.org/media/events/redroom-logo-dark.jpg){ width="200" align=left }](https://red-room-website.vercel.app/)  
                 **比赛名称** : [RedRoom](https://red-room-website.vercel.app/)  
@@ -275,10 +271,15 @@
                 **赛事主办** : Securinets_ISITCom (https://ctftime.org/team/459275)  
                 **添加日历** : https://ctftime.org/event/3564.ics  
                 
-    === "*已经结束*"
-        === "国内赛事"
-    
-        === "国外赛事"
+            ??? Quote "[THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://voidteamjo.com/)"  
+                [![](https://ctftime.org/media/events/4629f1fb-d404-4b4b-bd6a-4d0fe1cb157d.png){ width="200" align=left }](https://voidteamjo.com/)  
+                **比赛名称** : [THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes](https://voidteamjo.com/)  
+                **比赛形式** : Jeopardy  
+                **比赛时间** : 2026-12-29 20:00:00 - 2026-12-31 20:00:00 UTC+8  
+                **比赛权重** : 0.00  
+                **赛事主办** : OxV01D (https://ctftime.org/team/427687)  
+                **添加日历** : https://ctftime.org/event/3511.ics  
+                
             ??? Quote "[AutoReply CTF 2026](https://autoreplypro.xyz/)"  
                 [![](https://ctftime.org/media/events/ceeb4dc19ecf5855734c55a406357f8c.jpg){ width="200" align=left }](https://autoreplypro.xyz/)  
                 **比赛名称** : [AutoReply CTF 2026](https://autoreplypro.xyz/)  
@@ -293,7 +294,7 @@
                 **比赛名称** : [pothloe CTF 2026](https://pothloe.cc/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-12-28 04:00:00 - 2026-12-30 04:00:00 UTC+8  
-                **比赛权重** : 0  
+                **比赛权重** : 25.00  
                 **赛事主办** : pothloe cft (https://ctftime.org/team/454659)  
                 **添加日历** : https://ctftime.org/event/3516.ics  
                 
@@ -302,7 +303,7 @@
                 **比赛名称** : [BYPASS CTF 2026–27 Qualifiers](https://bypassctf.isdf.tech/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-12-26 13:00:00 - 2026-12-28 01:00:00 UTC+8  
-                **比赛权重** : 0  
+                **比赛权重** : 24.08  
                 **赛事主办** : ISDF AIT (https://ctftime.org/team/418683)  
                 **添加日历** : https://ctftime.org/event/3548.ics  
                 
@@ -311,7 +312,7 @@
                 **比赛名称** : [idktheCTF 2026 [$40,000 in prizes!]](http://ctf.idktheflag.sh/)  
                 **比赛形式** : Jeopardy  
                 **比赛时间** : 2026-12-26 09:00:00 - 2026-12-28 12:59:59 UTC+8  
-                **比赛权重** : 0  
+                **比赛权重** : 24.77  
                 **赛事主办** : idktheflag (https://ctftime.org/team/419270)  
                 **添加日历** : https://ctftime.org/event/3429.ics  
                 
@@ -1160,22 +1161,4 @@
                 **比赛权重** : 24.38  
                 **赛事主办** : b33tro0t (https://ctftime.org/team/380826)  
                 **添加日历** : https://ctftime.org/event/3435.ics  
-                
-            ??? Quote "[07CTF 2026](https://ctf.0bscuri7y.in/)"  
-                [![](https://ctftime.org/media/events/logo_112_1.png){ width="200" align=left }](https://ctf.0bscuri7y.in/)  
-                **比赛名称** : [07CTF 2026](https://ctf.0bscuri7y.in/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-09-19 20:00:00 - 2026-09-20 20:00:00 UTC+8  
-                **比赛权重** : 23.71  
-                **赛事主办** : 0bscuri7y (https://ctftime.org/team/370140)  
-                **添加日历** : https://ctftime.org/event/3365.ics  
-                
-            ??? Quote "[OmniCTF 2026 Finals](https://omnictf.com/)"  
-                [![](https://ctftime.org/media/events/Untitled_5.png){ width="200" align=left }](https://omnictf.com/)  
-                **比赛名称** : [OmniCTF 2026 Finals](https://omnictf.com/)  
-                **比赛形式** : Jeopardy  
-                **比赛时间** : 2026-09-19 14:00:00 - 2026-09-20 00:00:00 UTC+8  
-                **比赛权重** : 0.00  
-                **赛事主办** : OmniCYBR (https://ctftime.org/team/383015)  
-                **添加日历** : https://ctftime.org/event/3401.ics  
                 
